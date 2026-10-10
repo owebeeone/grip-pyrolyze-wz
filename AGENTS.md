@@ -11,3 +11,5 @@ This file defines workspace-level instructions for `grip-pyrolyze-dev` (parent c
 - Prefer canonical fixture, golden, snapshot, or integration-style coverage for successful end-to-end behavior when a project already has that harness.
 - Keep bespoke unit tests focused on narrow mechanics, recognition/parsing checks, edge-case failures, and diagnostics that the canonical harness cannot express cleanly.
 - Avoid duplicating the same success-path assertions in both bespoke tests and canonical output tests; duplicated coverage increases maintenance cost without improving confidence.
+
+Read and follow `AGENTS_GWZ.md` before doing any work in this workspace.

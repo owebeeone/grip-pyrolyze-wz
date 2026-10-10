@@ -1,0 +1,195 @@
+# Machine-managed by gwz. Hand edits to gwz.conf/ are detected and refused.
+# Structural changes: `gwz repo <add|clone|create|detach|attach|sync>`.
+# Already edited? Revert it, or `gwz init --update --force` to accept this state.
+schema: gwz.workspace/v0
+workspace:
+  id: ws_default
+members:
+- id: mem_rustpythonparser
+  path: RustPythonParser
+  type: git
+  source_id: src_rustpythonparser
+  active: true
+  desired:
+    branch: main
+  remotes:
+  - name: origin
+    url: git@github.com:owebeeone/RustPythonParser.git
+    fetch: true
+    push: true
+- id: mem_astichi
+  path: astichi
+  type: git
+  source_id: src_astichi
+  active: true
+  desired:
+    branch: main
+  remotes:
+  - name: origin
+    url: git@github.com:owebeeone/astichi.git
+    fetch: true
+    push: true
+- id: mem_grip_core
+  path: grip-core
+  type: git
+  source_id: src_grip_core
+  active: true
+  desired:
+    branch: main
+  remotes:
+  - name: origin
+    url: git@github.com:owebeeone/grip-core.git
+    fetch: true
+    push: true
+- id: mem_grip_lab
+  path: grip-lab
+  type: git
+  source_id: src_grip_lab
+  active: true
+  desired:
+    branch: serives-build
+  remotes:
+  - name: origin
+    url: git@github.com:owebeeone/git-lab.git
+    fetch: true
+    push: true
+- id: mem_grip_py
+  path: grip-py
+  type: git
+  source_id: src_grip_py
+  active: true
+  desired:
+    branch: main
+  remotes:
+  - name: origin
+    url: git@github.com:owebeeone/grip-py.git
+    fetch: true
+    push: true
+- id: mem_grip_py_demo
+  path: grip-py-demo
+  type: git
+  source_id: src_grip_py_demo
+  active: true
+  desired:
+    branch: main
+  remotes:
+  - name: origin
+    url: git@github.com:owebeeone/grip-py-demo.git
+    fetch: true
+    push: true
+- id: mem_grip_pyrolyze
+  path: grip-pyrolyze
+  type: git
+  source_id: src_grip_pyrolyze
+  active: true
+  desired:
+    branch: main
+  remotes:
+  - name: origin
+    url: git@github.com:owebeeone/grip-pyrolyze.git
+    fetch: true
+    push: true
+- id: mem_grip_pyrolyze_examples
+  path: grip-pyrolyze-examples
+  type: git
+  source_id: src_grip_pyrolyze_examples
+  active: true
+  desired:
+    branch: main
+  remotes:
+  - name: origin
+    url: git@github.com:owebeeone/grip-pyrolyze-examples.git
+    fetch: true
+    push: true
+- id: mem_grip_react
+  path: grip-react
+  type: git
+  source_id: src_grip_react
+  active: true
+  desired:
+    branch: main
+  remotes:
+  - name: origin
+    url: git@github.com:owebeeone/grip-react.git
+    fetch: true
+    push: true
+- id: mem_grip_react_demo
+  path: grip-react-demo
+  type: git
+  source_id: src_grip_react_demo
+  active: true
+  desired:
+    branch: main
+  remotes:
+  - name: origin
+    url: git@github.com:owebeeone/grip-react-demo.git
+    fetch: true
+    push: true
+- id: mem_grip_vue
+  path: grip-vue
+  type: git
+  source_id: src_grip_vue
+  active: true
+  desired:
+    commit: b8bf3973a8f0fd3bfc49fae7cf8ee7d160ec0441
+  remotes:
+  - name: origin
+    url: git@github.com:owebeeone/grip-vue.git
+    fetch: true
+    push: true
+- id: mem_grip_vue_demo
+  path: grip-vue-demo
+  type: git
+  source_id: src_grip_vue_demo
+  active: true
+  desired:
+    commit: 7e3c748c24746a57aad29fd0a30531a4c244fbe7
+  remotes:
+  - name: origin
+    url: git@github.com:owebeeone/grip-vue-demo.git
+    fetch: true
+    push: true
+- id: mem_huggy
+  path: huggy
+  type: git
+  source_id: src_huggy
+  active: false
+  desired:
+    branch: main
+  remotes: []
+- id: mem_pyrolyze
+  path: pyrolyze
+  type: git
+  source_id: src_pyrolyze
+  active: true
+  desired:
+    branch: main
+  remotes:
+  - name: origin
+    url: git@github.com:owebeeone/pyrolyze.git
+    fetch: true
+    push: true
+- id: mem_yidl
+  path: yidl
+  type: git
+  source_id: src_yidl
+  active: true
+  desired:
+    branch: main
+  remotes:
+  - name: origin
+    url: git@github.com:owebeeone/yidl.git
+    fetch: true
+    push: true
+- id: mem_yidl_lifecycle
+  path: yidl-lifecycle
+  type: git
+  source_id: src_yidl_lifecycle
+  active: true
+  desired:
+    branch: main
+  remotes:
+  - name: origin
+    url: git@github.com:owebeeone/yidl-lifecycle.git
+    fetch: true
+    push: true
