@@ -137,6 +137,15 @@ members:
     detached: false
     dirty: false
     materialized: true
+  mem_yidl_cache:
+    path: yidl-cache
+    source_id: src_yidl_cache
+    source_kind: git
+    commit: a4ae595e0f9835a86dadec3bedebd383ebf9ae2f
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
   mem_yidl_lifecycle:
     path: yidl-lifecycle
     source_id: src_yidl_lifecycle

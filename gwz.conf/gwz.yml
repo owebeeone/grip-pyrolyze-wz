@@ -205,3 +205,11 @@ members:
     url: https://github.com/owebeeone/glade-decl-ts.git
     fetch: true
     push: true
+- id: mem_yidl_cache
+  path: yidl-cache
+  type: git
+  source_id: src_yidl_cache
+  active: true
+  desired:
+    branch: main
+  remotes: []
