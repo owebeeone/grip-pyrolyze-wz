@@ -51,7 +51,7 @@ members:
     path: grip-py-demo
     source_id: src_grip_py_demo
     source_kind: git
-    commit: b0fe15ed2a4f3b867a851552fd040c741ff3e2d3
+    commit: f1359216e1194f99b816f294c2d4652face62322
     branch: main
     detached: false
     dirty: false
@@ -114,10 +114,10 @@ members:
     path: pyrolyze
     source_id: src_pyrolyze
     source_kind: git
-    commit: 1df84757a977d226869c4a091571d13b75b28fc6
+    commit: fa267611a9d956cf6e516155ef0c687bee5e4cc6
     branch: main
     detached: false
-    dirty: false
+    dirty: true
     materialized: true
   mem_rustpythonparser:
     path: RustPythonParser
