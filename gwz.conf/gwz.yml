@@ -131,7 +131,7 @@ members:
   source_id: src_grip_vue
   active: true
   desired:
-    commit: b8bf3973a8f0fd3bfc49fae7cf8ee7d160ec0441
+    branch: main
   remotes:
   - name: origin
     url: git@github.com:owebeeone/grip-vue.git
@@ -143,7 +143,7 @@ members:
   source_id: src_grip_vue_demo
   active: true
   desired:
-    commit: 7e3c748c24746a57aad29fd0a30531a4c244fbe7
+    branch: main
   remotes:
   - name: origin
     url: git@github.com:owebeeone/grip-vue-demo.git

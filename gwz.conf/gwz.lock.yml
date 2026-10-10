@@ -97,7 +97,8 @@ members:
     source_id: src_grip_vue
     source_kind: git
     commit: b8bf3973a8f0fd3bfc49fae7cf8ee7d160ec0441
-    detached: true
+    branch: main
+    detached: false
     dirty: false
     materialized: true
   mem_grip_vue_demo:
@@ -105,7 +106,8 @@ members:
     source_id: src_grip_vue_demo
     source_kind: git
     commit: 7e3c748c24746a57aad29fd0a30531a4c244fbe7
-    detached: true
+    branch: main
+    detached: false
     dirty: false
     materialized: true
   mem_pyrolyze:
