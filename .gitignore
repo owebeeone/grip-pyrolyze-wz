@@ -4,9 +4,14 @@
 .vscode/local_settings.py
 .vscode/settings.json
 .dev-venv/
+.venv*/
 __pycache__/
 *.pyc
 scratch/
 .project_viewer_server.json
 .project_viewer_server.lock
 .project_viewer/
+*.aiar*.sh
+*.aiar*.txt
+.pyrolyze_dump/
+yidl-lifecycle-yisl.sh.txt

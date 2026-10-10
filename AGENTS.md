@@ -1,11 +1,16 @@
 # AGENTS
 
 ## Scope
-This file defines workspace-level instructions for `grip-pyrolyze-dev` (parent checkout and its submodules).
+This file defines workspace-level instructions for `grip-pyrolyze-wz` (GWZ workspace root and its member repositories).
+
+## GWZ transition
+- On 2026-10-10, the workspace transitioned from the `grip-pyrolyze-dev` submodule layout to GWZ. Members are now self-contained Git repositories, not root Git submodules; do not use submodule commands to manage them.
+- `grip-pyrolyze-wz` is the canonical workspace. Legacy `grip-pyrolyze-dev` references now resolve to it, but all future commands, working directories, and file references must use the `grip-pyrolyze-wz` name explicitly.
+- Use GWZ for workspace-wide operations and membership changes; do not manually edit GWZ-managed instructions or configuration.
 
 ## Paths in version control
 - Do not store absolute filesystem paths (for example `/Users/...` or `C:\...`) in any committed file—docs, configs, examples, scripts, or tests.
-- Prefer paths relative to the **root of the git repository that owns the file**. When this checkout nests submodules, truncate to that submodule root (e.g. `pyrolyze/examples/foo.py`), not a path through the parent workspace or a machine-specific prefix.
+- Prefer paths relative to the **root of the git repository that owns the file**. In a member repository, use its own root (e.g. `examples/foo.py` inside `pyrolyze`), not a path through the parent workspace or a machine-specific prefix.
 
 ## Test coverage shape
 - Prefer canonical fixture, golden, snapshot, or integration-style coverage for successful end-to-end behavior when a project already has that harness.

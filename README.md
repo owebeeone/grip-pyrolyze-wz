@@ -1,70 +1,54 @@
-# grip-dev
+# grip-pyrolyze-wz
 
-`grip-dev` is the development umbrella repository for GRIP Python work.
+GWZ development workspace for GRIP, Pyrolyze, Astichi, YIDL, and YIDL lifecycle.
+Member directories are ordinary, self-contained Git repositories, not submodules.
 
-GitHub:
-- `git@github.com:owebeeone/grip-dev.git`
+## Migration Status
 
-## Clone
+This workspace was copied from the existing development checkout using APFS
+copy-on-write and converted locally. The original remains the fallback.
+Repository history, branches, tags, staged changes, and unfinished work were
+preserved. The migration is committed locally; it has not been pushed.
 
-```bash
-git clone --recursive git@github.com:owebeeone/grip-dev.git
-cd grip-dev
+Read [the migration verification record](dev-docs/GWZMigration.md) before accepting
+the migration or publishing it. The root still has the original `grip-dev`
+remote; a publication destination must be decided before pushing. Initial GWZ
+configuration is committed and available for GWZ local-clone lanes.
+
+## Workspace Commands
+
+Activate the workspace environment to select the current Rust GWZ CLI ahead
+of the stale Python launcher, or invoke `.venv/bin/gwz` directly:
+
+```sh
+source .venv/bin/activate
+gwz ls --local
+gwz status
+gwz diff
+gwz forall -- git status --short
 ```
 
-If already cloned without submodules:
+Do not run submodule initialization or update commands in this workspace.
+Read `AGENTS.md` and `AGENTS_GWZ.md` before agent work.
 
-```bash
-git submodule update --init --recursive
+## Python Environment
+
+The root environment was rebuilt with the existing third-party package versions
+and editable installations pointing at this workspace:
+
+```sh
+source .venv/bin/activate
+cd pyrolyze
+python -m pytest tests/test_runtime_context_state_lcm_construction.py -q
 ```
 
-## Submodules
+The copied root and four project environments are retained as
+`.venv-before-gwz` beside their replacements. Those backups contain old paths;
+do not activate them. The obsolete project viewer and submodule-info server
+were removed. Remaining submodule-oriented setup tools have not been adapted
+or verified for GWZ.
 
-- `grip-py` -> `git@github.com:owebeeone/grip-py.git`
-- `grip-py-demo` -> `git@github.com:owebeeone/grip-py-demo.git`
+## Existing Design Documents
 
-## Workspace Setup
-
-Install dev-setup script dependencies:
-
-```bash
-pip install -r dev-setup/src/requirements.txt
-```
-
-Collect workspace runtime + test dependencies and install them into the active `uv` environment:
-
-```bash
-python dev-setup/src/collect_dependencies/collect_dependencies.py --workspace-root . --uv-install
-```
-
-Generate or refresh VS Code workspace config:
-
-```bash
-python dev-setup/src/vscode_configutator/vscode_configutator.py --workspace-root .
-```
-
-This manages:
-- `.vscode/settings.json`
-- `.vscode/launch.json`
-- `.vscode/.env`
-- `.vscode/local_settings.py`
-
-## Project Viewer Proof of Concept
-
-`project_viewer.py` is a small FastAPI/Graphviz proof of concept for onboarding into this
-workspace. It renders the root repository and submodules, shows git status and metadata, and
-includes early command-session experiments such as `git pull --ff-only`.
-
-Run it from the repository root:
-
-```bash
-python project_viewer.py
-```
-
-Then open <http://localhost:8000>. Re-running the script replaces the previous viewer process
-and keeps the same port when possible. This is intended as a temporary project browser; the next
-iteration should likely be a proper React/GRIP application with a more serious tool surface.
-
-## Spec
-
-- `docs/GRIPPY_SPEC.md` contains the current package/API transition specification.
+The root `docs/` directory and member development documentation were preserved.
+`docs/GRIPPY_SPEC.md` contains the package/API transition specification.
