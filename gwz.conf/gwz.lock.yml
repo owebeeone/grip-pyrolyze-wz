@@ -114,10 +114,10 @@ members:
     path: pyrolyze
     source_id: src_pyrolyze
     source_kind: git
-    commit: fa267611a9d956cf6e516155ef0c687bee5e4cc6
+    commit: 0ae2e710eafe4a9b7729e2e40f83a2a19540911d
     branch: main
     detached: false
-    dirty: true
+    dirty: false
     materialized: true
   mem_rustpythonparser:
     path: RustPythonParser
