@@ -178,7 +178,7 @@ members:
     branch: main
   remotes:
   - name: origin
-    url: git@github.com:owebeeone/yidl.git
+    url: https://github.com/owebeeone/yidl.git
     fetch: true
     push: true
 - id: mem_yidl_lifecycle
@@ -190,7 +190,7 @@ members:
     branch: main
   remotes:
   - name: origin
-    url: git@github.com:owebeeone/yidl-lifecycle.git
+    url: https://github.com/owebeeone/yidl-lifecycle.git
     fetch: true
     push: true
 - id: mem_glade_decl_ts
@@ -215,5 +215,37 @@ members:
   remotes:
   - name: origin
     url: git@github.com:owebeeone/yidl-cache.git
+    fetch: true
+    push: true
+- id: mem_pyrocat
+  path: pyrocat
+  type: git
+  source_id: src_pyrocat
+  active: true
+  desired:
+    local_only: true
+  remotes: []
+- id: mem_yidl_undoable
+  path: yidl_undoable
+  type: git
+  source_id: src_yidl_undoable
+  active: true
+  desired:
+    branch: main
+  remotes:
+  - name: origin
+    url: https://github.com/owebeeone/yidl-undoable.git
+    fetch: true
+    push: true
+- id: mem_yidl_dataclass
+  path: yidl-dataclass
+  type: git
+  source_id: src_yidl_dataclass
+  active: true
+  desired:
+    branch: main
+  remotes:
+  - name: origin
+    url: https://github.com/owebeeone/yidl-dataclass.git
     fetch: true
     push: true

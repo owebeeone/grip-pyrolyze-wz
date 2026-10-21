@@ -6,7 +6,7 @@ members:
     path: astichi
     source_id: src_astichi
     source_kind: git
-    commit: 1c47f781d3804130fdd61cbee07a3b2e4529158a
+    commit: ce47c629973d8e5a6340ceaa89b0bc3e8788d5fe
     branch: main
     detached: false
     dirty: false
@@ -24,7 +24,7 @@ members:
     path: grip-core
     source_id: src_grip_core
     source_kind: git
-    commit: 8240862502555253e36babe6994631402767875b
+    commit: 42746658237c11a72e4e77b5236957441a225869
     branch: main
     detached: false
     dirty: false
@@ -78,7 +78,7 @@ members:
     path: grip-react
     source_id: src_grip_react
     source_kind: git
-    commit: c13b8a75e88e33cd8dcaf5222a06c76d4370d010
+    commit: 2a42485c95a40d81f527db5f246cb5c6d8b579c0
     branch: main
     detached: false
     dirty: false
@@ -87,7 +87,7 @@ members:
     path: grip-react-demo
     source_id: src_grip_react_demo
     source_kind: git
-    commit: 5a17ea47dfd01ca532f9377335385018ed7c67fd
+    commit: 7a4030d8ed027422b1fa72ca7e5ccc095ebf3803
     branch: main
     detached: false
     dirty: false
@@ -96,7 +96,7 @@ members:
     path: grip-vue
     source_id: src_grip_vue
     source_kind: git
-    commit: b8bf3973a8f0fd3bfc49fae7cf8ee7d160ec0441
+    commit: 9a14eae84e90e830cc5a5bed47ee1f84f5e5003e
     branch: main
     detached: false
     dirty: false
@@ -105,7 +105,15 @@ members:
     path: grip-vue-demo
     source_id: src_grip_vue_demo
     source_kind: git
-    commit: 7e3c748c24746a57aad29fd0a30531a4c244fbe7
+    commit: a840ec9fb9ec9b2ebe0da67244e392e2d82fa604
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
+  mem_pyrocat:
+    path: pyrocat
+    source_id: src_pyrocat
+    source_kind: git
     branch: main
     detached: false
     dirty: false
@@ -132,7 +140,7 @@ members:
     path: yidl
     source_id: src_yidl
     source_kind: git
-    commit: 9d374f88445c426a56d5dd1f96fad112d1ec5417
+    commit: 39d3d5386aceb1da0e2150cf2165ba202d0fa345
     branch: main
     detached: false
     dirty: false
@@ -146,11 +154,29 @@ members:
     detached: false
     dirty: false
     materialized: true
+  mem_yidl_dataclass:
+    path: yidl-dataclass
+    source_id: src_yidl_dataclass
+    source_kind: git
+    commit: 202b01c879eb0ffb724158efe783b379fe522031
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
   mem_yidl_lifecycle:
     path: yidl-lifecycle
     source_id: src_yidl_lifecycle
     source_kind: git
-    commit: 230362f642d6e9205897698670fe5f87d2c905ce
+    commit: ee5ba633efdeac9fbdd74cfe67ecd975eab8a26d
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
+  mem_yidl_undoable:
+    path: yidl_undoable
+    source_id: src_yidl_undoable
+    source_kind: git
+    commit: ca68b8271841931506297db316911fe0ed3ad332
     branch: main
     detached: false
     dirty: false
