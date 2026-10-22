@@ -132,7 +132,7 @@ members:
     path: yidl
     source_id: src_yidl
     source_kind: git
-    commit: 8bf33765868d9c2e50476fc7a1698c3f0b2c4f08
+    commit: 30eb0d4768f411d8ef1865feb68877017634a401
     branch: main
     detached: false
     dirty: false
@@ -141,7 +141,7 @@ members:
     path: yidl-cache
     source_id: src_yidl_cache
     source_kind: git
-    commit: 6d91a0cec59bb926e4ffb627847a6e1562b0dc9e
+    commit: f8d883a40d49105ba37fcfdf76d38d1b23af6ea8
     branch: main
     detached: false
     dirty: false
