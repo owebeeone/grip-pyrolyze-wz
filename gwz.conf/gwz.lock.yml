@@ -110,15 +110,6 @@ members:
     detached: false
     dirty: false
     materialized: true
-  mem_pyrocat:
-    path: pyrocat
-    source_id: src_pyrocat
-    source_kind: git
-    commit: ae28d69ae02768b53f80924cd006580ea81b96d2
-    branch: main
-    detached: false
-    dirty: false
-    materialized: true
   mem_pyrolyze:
     path: pyrolyze
     source_id: src_pyrolyze

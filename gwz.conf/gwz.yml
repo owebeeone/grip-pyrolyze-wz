@@ -221,7 +221,7 @@ members:
   path: pyrocat
   type: git
   source_id: src_pyrocat
-  active: true
+  active: false
   desired:
     local_only: true
   remotes: []
