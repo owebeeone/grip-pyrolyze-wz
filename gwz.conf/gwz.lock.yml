@@ -114,6 +114,7 @@ members:
     path: pyrocat
     source_id: src_pyrocat
     source_kind: git
+    commit: ae28d69ae02768b53f80924cd006580ea81b96d2
     branch: main
     detached: false
     dirty: false
@@ -140,7 +141,7 @@ members:
     path: yidl
     source_id: src_yidl
     source_kind: git
-    commit: 39d3d5386aceb1da0e2150cf2165ba202d0fa345
+    commit: ee5ded0854aa5b1fc0ddfa7213b765009b63bb95
     branch: main
     detached: false
     dirty: false
