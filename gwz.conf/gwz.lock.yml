@@ -168,7 +168,7 @@ members:
     path: yidl_undoable
     source_id: src_yidl_undoable
     source_kind: git
-    commit: ca68b8271841931506297db316911fe0ed3ad332
+    commit: db7f0045dac0d468a88d295b3b51c180c16149de
     branch: main
     detached: false
     dirty: false
