@@ -7,8 +7,7 @@ members:
     source_id: src_astichi
     source_kind: git
     commit: ce47c629973d8e5a6340ceaa89b0bc3e8788d5fe
-    branch: main
-    detached: false
+    detached: true
     dirty: false
     materialized: true
   mem_glade_decl_ts:
@@ -16,8 +15,7 @@ members:
     source_id: src_glade_decl_ts
     source_kind: git
     commit: 681db3bcc7934f64750840fea94a4fdd311edb28
-    branch: main
-    detached: false
+    detached: true
     dirty: false
     materialized: true
   mem_grip_core:
@@ -25,8 +23,7 @@ members:
     source_id: src_grip_core
     source_kind: git
     commit: 42746658237c11a72e4e77b5236957441a225869
-    branch: main
-    detached: false
+    detached: true
     dirty: false
     materialized: true
   mem_grip_lab:
@@ -114,7 +111,7 @@ members:
     path: pyrolyze
     source_id: src_pyrolyze
     source_kind: git
-    commit: 092d055294df97666bee473126708c2868379c2d
+    commit: 10f03b703c361c2de9a57a00f8f0fecd079e1bcb
     branch: main
     detached: false
     dirty: false
@@ -132,8 +129,8 @@ members:
     path: yidl
     source_id: src_yidl
     source_kind: git
-    commit: 30eb0d4768f411d8ef1865feb68877017634a401
-    branch: main
+    commit: 28d4bbee7d80d8779c016d0c5aa9c7f5ab015fdf
+    branch: codex/yidl-concept-pattern-observations
     detached: false
     dirty: false
     materialized: true
@@ -141,7 +138,7 @@ members:
     path: yidl-cache
     source_id: src_yidl_cache
     source_kind: git
-    commit: f8d883a40d49105ba37fcfdf76d38d1b23af6ea8
+    commit: ec8404308587d985be75056bcc51c7210366f404
     branch: main
     detached: false
     dirty: false
@@ -150,25 +147,23 @@ members:
     path: yidl-dataclass
     source_id: src_yidl_dataclass
     source_kind: git
-    commit: 202b01c879eb0ffb724158efe783b379fe522031
-    branch: main
-    detached: false
+    commit: 6c39c45ec31aca46665c29eaf69d2033cb4fe594
+    detached: true
     dirty: false
     materialized: true
   mem_yidl_lifecycle:
     path: yidl-lifecycle
     source_id: src_yidl_lifecycle
     source_kind: git
-    commit: e979f2412b809e2a8a60eefb942790cef1e715ff
-    branch: main
-    detached: false
+    commit: 88663a63e8685df5ecd6d7668f0d333a9ce4577b
+    detached: true
     dirty: false
     materialized: true
   mem_yidl_undoable:
     path: yidl_undoable
     source_id: src_yidl_undoable
     source_kind: git
-    commit: db7f0045dac0d468a88d295b3b51c180c16149de
+    commit: 965f7a27e6aa5eae53251fd8d31f70d9f7da5cf9
     branch: main
     detached: false
     dirty: false
