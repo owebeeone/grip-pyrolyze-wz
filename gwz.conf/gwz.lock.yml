@@ -168,8 +168,8 @@ members:
     path: yidl
     source_id: src_yidl
     source_kind: git
-    commit: 28d4bbee7d80d8779c016d0c5aa9c7f5ab015fdf
-    branch: codex/yidl-concept-pattern-observations
+    commit: f1ef88fb1ec6217f13391caf08d8a23bf153c11d
+    branch: main
     detached: false
     dirty: false
     materialized: true
