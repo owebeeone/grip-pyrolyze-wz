@@ -1,0 +1,223 @@
+schema: gwz.marker/v0
+gwz_commit_id: 01a24112-3888-7ab5-8e5c-1b0044f286fe
+workspace_id: ws_default
+origin_url_hash: sha256:f078548bd15eadc502225a8f2f475475f5a7bb99277169b18292c25d5b0016a7
+created_at: unix-ms:1796388042944
+created_by:
+  actor_id: unknown
+root:
+  path: .
+  before_commit: aa7921d69818dc1d44796d2168af99abae656cd6
+  branch: main
+selected_targets:
+- '@root'
+committed_targets:
+- '@root'
+members:
+  mem_astichi:
+    path: astichi
+    source_id: src_astichi
+    source_kind: git
+    commit: ed8dce8680a0f4ff84ceec6b50b5de4fd086cd83
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
+  mem_glade_decl_ts:
+    path: glade-decl-ts
+    source_id: src_glade_decl_ts
+    source_kind: git
+    commit: 15323d2d0d52236054652e9ed476d231f1e90c9c
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
+  mem_grip_core:
+    path: grip-core
+    source_id: src_grip_core
+    source_kind: git
+    commit: b9d7149a1c3748ad2b4490d9d70ca23ee121268f
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
+  mem_grip_lab:
+    path: grip-lab
+    source_id: src_grip_lab
+    source_kind: git
+    commit: a60e73f2ef8617f582c1ec31626582d9381b0cc6
+    branch: serives-build
+    detached: false
+    dirty: false
+    materialized: true
+  mem_grip_py:
+    path: grip-py
+    source_id: src_grip_py
+    source_kind: git
+    commit: ac73428205263a9d87c5da77e06e710b8f066dbc
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
+  mem_grip_py_demo:
+    path: grip-py-demo
+    source_id: src_grip_py_demo
+    source_kind: git
+    commit: c8b4229a049036d687c76ebf02189760ed3c5a3c
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
+  mem_grip_pyrolyze:
+    path: grip-pyrolyze
+    source_id: src_grip_pyrolyze
+    source_kind: git
+    commit: e01bf1c39648e262ec8f9908c86f256551649f42
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
+  mem_grip_pyrolyze_examples:
+    path: grip-pyrolyze-examples
+    source_id: src_grip_pyrolyze_examples
+    source_kind: git
+    commit: 14bf652e42c8fb851cf31d6baacd9a83ffadfa18
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
+  mem_grip_react:
+    path: grip-react
+    source_id: src_grip_react
+    source_kind: git
+    commit: 2a42485c95a40d81f527db5f246cb5c6d8b579c0
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
+  mem_grip_react_demo:
+    path: grip-react-demo
+    source_id: src_grip_react_demo
+    source_kind: git
+    commit: 7a4030d8ed027422b1fa72ca7e5ccc095ebf3803
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
+  mem_grip_vue:
+    path: grip-vue
+    source_id: src_grip_vue
+    source_kind: git
+    commit: 9a14eae84e90e830cc5a5bed47ee1f84f5e5003e
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
+  mem_grip_vue_demo:
+    path: grip-vue-demo
+    source_id: src_grip_vue_demo
+    source_kind: git
+    commit: a840ec9fb9ec9b2ebe0da67244e392e2d82fa604
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
+  mem_pyrolyze:
+    path: pyrolyze
+    source_id: src_pyrolyze
+    source_kind: git
+    commit: 2f52e7b224427754b55416879ea4127d813c912f
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
+  mem_pyrolyze_appkit:
+    path: pyrolyze-appkit
+    source_id: src_pyrolyze_appkit
+    source_kind: git
+    commit: 4e63e51e56dc2cd8d40385b3a3e9c388a2e46421
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
+  mem_pyrolyze_dearpygui:
+    path: pyrolyze-dearpygui
+    source_id: src_pyrolyze_dearpygui
+    source_kind: git
+    commit: e7293b7b7b3447cb1fd95757cf85c380ed35b43c
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
+  mem_pyrolyze_qt6:
+    path: pyrolyze-qt6
+    source_id: src_pyrolyze_qt6
+    source_kind: git
+    commit: 01d1b2c4343cc17d84cefd377a222cfa434c7b24
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
+  mem_pyrolyze_tk:
+    path: pyrolyze-tk
+    source_id: src_pyrolyze_tk
+    source_kind: git
+    commit: 8584ce4f35de6aaec2e74e6515a9c9455c073486
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
+  mem_rustpythonparser:
+    path: RustPythonParser
+    source_id: src_rustpythonparser
+    source_kind: git
+    commit: 18343073aac091e5d9717b5168c53841bbcaf398
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
+  mem_yidl:
+    path: yidl
+    source_id: src_yidl
+    source_kind: git
+    commit: 28d4bbee7d80d8779c016d0c5aa9c7f5ab015fdf
+    branch: codex/yidl-concept-pattern-observations
+    detached: false
+    dirty: false
+    materialized: true
+  mem_yidl_cache:
+    path: yidl-cache
+    source_id: src_yidl_cache
+    source_kind: git
+    commit: ec8404308587d985be75056bcc51c7210366f404
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
+  mem_yidl_dataclass:
+    path: yidl-dataclass
+    source_id: src_yidl_dataclass
+    source_kind: git
+    commit: ba889e3d4ddad54563ffdb26ca2bf2367a1ac8c8
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
+  mem_yidl_lifecycle:
+    path: yidl-lifecycle
+    source_id: src_yidl_lifecycle
+    source_kind: git
+    commit: 2637ea9b951bf1523dc359976dc3816b834c01b0
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
+  mem_yidl_undoable:
+    path: yidl_undoable
+    source_id: src_yidl_undoable
+    source_kind: git
+    commit: 965f7a27e6aa5eae53251fd8d31f70d9f7da5cf9
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true

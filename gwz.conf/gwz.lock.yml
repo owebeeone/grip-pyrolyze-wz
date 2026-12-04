@@ -6,24 +6,27 @@ members:
     path: astichi
     source_id: src_astichi
     source_kind: git
-    commit: ce47c629973d8e5a6340ceaa89b0bc3e8788d5fe
-    detached: true
+    commit: ed8dce8680a0f4ff84ceec6b50b5de4fd086cd83
+    branch: main
+    detached: false
     dirty: false
     materialized: true
   mem_glade_decl_ts:
     path: glade-decl-ts
     source_id: src_glade_decl_ts
     source_kind: git
-    commit: 681db3bcc7934f64750840fea94a4fdd311edb28
-    detached: true
+    commit: 15323d2d0d52236054652e9ed476d231f1e90c9c
+    branch: main
+    detached: false
     dirty: false
     materialized: true
   mem_grip_core:
     path: grip-core
     source_id: src_grip_core
     source_kind: git
-    commit: 42746658237c11a72e4e77b5236957441a225869
-    detached: true
+    commit: b9d7149a1c3748ad2b4490d9d70ca23ee121268f
+    branch: main
+    detached: false
     dirty: false
     materialized: true
   mem_grip_lab:
@@ -183,16 +186,18 @@ members:
     path: yidl-dataclass
     source_id: src_yidl_dataclass
     source_kind: git
-    commit: 6c39c45ec31aca46665c29eaf69d2033cb4fe594
-    detached: true
+    commit: ba889e3d4ddad54563ffdb26ca2bf2367a1ac8c8
+    branch: main
+    detached: false
     dirty: false
     materialized: true
   mem_yidl_lifecycle:
     path: yidl-lifecycle
     source_id: src_yidl_lifecycle
     source_kind: git
-    commit: 88663a63e8685df5ecd6d7668f0d333a9ce4577b
-    detached: true
+    commit: 2637ea9b951bf1523dc359976dc3816b834c01b0
+    branch: main
+    detached: false
     dirty: false
     materialized: true
   mem_yidl_undoable:
