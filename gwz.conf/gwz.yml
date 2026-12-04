@@ -249,3 +249,35 @@ members:
     url: https://github.com/owebeeone/yidl-dataclass.git
     fetch: true
     push: true
+- id: mem_pyrolyze_qt6
+  path: pyrolyze-qt6
+  type: git
+  source_id: src_pyrolyze_qt6
+  active: true
+  desired:
+    local_only: true
+  remotes: []
+- id: mem_pyrolyze_tk
+  path: pyrolyze-tk
+  type: git
+  source_id: src_pyrolyze_tk
+  active: true
+  desired:
+    local_only: true
+  remotes: []
+- id: mem_pyrolyze_dearpygui
+  path: pyrolyze-dearpygui
+  type: git
+  source_id: src_pyrolyze_dearpygui
+  active: true
+  desired:
+    local_only: true
+  remotes: []
+- id: mem_pyrolyze_appkit
+  path: pyrolyze-appkit
+  type: git
+  source_id: src_pyrolyze_appkit
+  active: true
+  desired:
+    local_only: true
+  remotes: []
