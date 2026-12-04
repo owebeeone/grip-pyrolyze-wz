@@ -6,8 +6,8 @@ members:
     path: astichi
     source_id: src_astichi
     source_kind: git
-    commit: ccab9734a39243ccf536593862b7cf9e9d7d56f5
-    branch: windows-abi3-wheels
+    commit: ed8dce8680a0f4ff84ceec6b50b5de4fd086cd83
+    branch: main
     detached: false
     dirty: false
     materialized: true
