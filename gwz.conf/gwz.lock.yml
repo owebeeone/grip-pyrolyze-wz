@@ -34,7 +34,7 @@ members:
     source_id: src_grip_lab
     source_kind: git
     commit: a60e73f2ef8617f582c1ec31626582d9381b0cc6
-    branch: serives-build
+    branch: main
     detached: false
     dirty: false
     materialized: true

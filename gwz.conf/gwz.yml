@@ -47,7 +47,7 @@ members:
   source_id: src_grip_lab
   active: true
   desired:
-    branch: serives-build
+    branch: main
   remotes:
   - name: origin
     url: git@github.com:owebeeone/git-lab.git
