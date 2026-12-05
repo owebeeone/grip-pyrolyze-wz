@@ -75,17 +75,17 @@ a quick win is wanted.
 - [x] `RT-2` (Blocker) — A setter called after its component unmounted makes the next flush raise
 - [x] `RT-3` (Blocker) — An off-thread store notification can leave a boundary queued with no flush posted
 - [x] `RT-4` (Decision) — One raising effect disables the root for good
-- [ ] `RT-5` (Blocker) — A state write during an open render pass is stored but never rendered
-- [ ] `RT-6` (Blocker) — Runtime-context injection ignores the exported alias `PlainCallRuntimeContext`
-- [ ] `RT-7` (Should fix) — User values whose `==` is not a bool crash every dirty check
-- [ ] `RT-8` (Should fix) — "No deps" means different things for `use_effect` and `use_memo`
+- [x] `RT-5` (Blocker) — A state write during an open render pass is stored but never rendered
+- [x] `RT-6` (Blocker) — Runtime-context injection ignores the exported alias `PlainCallRuntimeContext`
+- [x] `RT-7` (Should fix) — User values whose `==` is not a bool crash every dirty check
+- [x] `RT-8` (Should fix) — "No deps" means different things for `use_effect` and `use_memo`
 - [ ] `RT-9` (Should fix) — One leaf `set_state` costs O(whole app)
 - [x] `RT-10` (Should fix) — `_queued_invalidations` grows by one entry per state update and is never read
 - [x] `RT-11` (Should fix) — A `@pyrolyze` container helper that owns a slot cannot be used twice in one component
 - [ ] `RT-12` (Should fix) — Public `RenderContext.walk_context_graph()` always raises
 - [x] `RT-13` (Should fix) — There is no root teardown; cleanups of a mounted tree run only on garbage collection
-- [ ] `RT-14` (Should fix) — Hooks cannot be composed in a custom hook; `use_unmount` runs the first render's closure
-- [ ] `RT-15` (Should fix) — The `pyrolyze` stub gives one misleading error for three different mistakes
+- [x] `RT-14` (Should fix) — Hooks cannot be composed in a custom hook; `use_unmount` runs the first render's closure
+- [x] `RT-15` (Should fix) — The `pyrolyze` stub gives one misleading error for three different mistakes
 - [x] `RT-16` (Minor) — Two small error-handling faults
 - [ ] `RT-17` (Minor) — The V1 reconciler leaks bindings when a reconcile fails midway
 - [ ] `RT-18` (Minor) — Undocumented behaviour switch and rollout vocabulary in user-facing errors
