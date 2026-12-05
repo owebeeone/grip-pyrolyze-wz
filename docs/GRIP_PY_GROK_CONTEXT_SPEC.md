@@ -177,7 +177,7 @@ These are sufficient to test graph semantics before production taps exist.
 ## 7. Planned File Layout
 
 ```text
-grip-py/src/grip_py/core/
+grip-py/src/grip_core/core/
   grip.py                      # already implemented
   drip.py                      # already implemented
   task_queue.py                # new

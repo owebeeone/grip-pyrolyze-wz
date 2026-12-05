@@ -24,7 +24,7 @@ members:
     path: grip-core
     source_id: src_grip_core
     source_kind: git
-    commit: b9d7149a1c3748ad2b4490d9d70ca23ee121268f
+    commit: 3caace751a80ba4dbe2cdc8bc4bc9dde68943db8
     branch: main
     detached: false
     dirty: false
@@ -42,7 +42,7 @@ members:
     path: grip-py
     source_id: src_grip_py
     source_kind: git
-    commit: ea498948776b0fb1a7b53d1d138c3a5831e48f5e
+    commit: 355892556086b91a6dfa295b748d69390bcc677a
     branch: main
     detached: false
     dirty: false
@@ -51,7 +51,7 @@ members:
     path: grip-py-demo
     source_id: src_grip_py_demo
     source_kind: git
-    commit: ff1924796c222bb47e8c718b3e81fcc0bc33a36a
+    commit: 4da9b66c23396ccc2600b373531b1d1cf3fb1f5b
     branch: main
     detached: false
     dirty: false
@@ -60,7 +60,7 @@ members:
     path: grip-pyrolyze
     source_id: src_grip_pyrolyze
     source_kind: git
-    commit: 9a2c4f1c10998e2300b467836dce71ca301d2410
+    commit: 22155dc87fdf2abd4e5c3569e3a82f62342ea8f0
     branch: main
     detached: false
     dirty: false
@@ -69,7 +69,7 @@ members:
     path: grip-pyrolyze-examples
     source_id: src_grip_pyrolyze_examples
     source_kind: git
-    commit: 5e42c4ed46478b8383c7cc8e36173201d710c1ee
+    commit: 55b74f0451ea9ccc9cbba2346a53ff5c5e2cd6b2
     branch: main
     detached: false
     dirty: false
@@ -87,7 +87,7 @@ members:
     path: grip-react-demo
     source_id: src_grip_react_demo
     source_kind: git
-    commit: 7a4030d8ed027422b1fa72ca7e5ccc095ebf3803
+    commit: 2f4a4d4fce91b5bfc1ae30096171e719dc326f8a
     branch: main
     detached: false
     dirty: false
@@ -114,7 +114,7 @@ members:
     path: pyrolyze
     source_id: src_pyrolyze
     source_kind: git
-    commit: ed9b633c779fb46e5be3c9bb462453992fb21eb0
+    commit: 9d1c5c45a41dfd4035f9f4f0d86066abd6795aba
     branch: main
     detached: false
     dirty: false
@@ -123,7 +123,7 @@ members:
     path: pyrolyze-appkit
     source_id: src_pyrolyze_appkit
     source_kind: git
-    commit: 0a28419f05e38bcd180279fe637e58091be3669d
+    commit: 6c5a73ce0528062e278b14d3d80fae7621c17ef9
     branch: main
     detached: false
     dirty: false

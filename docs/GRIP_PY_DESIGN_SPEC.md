@@ -41,7 +41,7 @@ grip-py/
   pyproject.toml
   README.md
   src/
-    grip_py/
+    grip_core/
       __init__.py
       core/
         __init__.py
@@ -54,8 +54,8 @@ grip-py/
 ```
 
 Notes:
-- `src/grip_py/core/grip.py` is the `grip-core/src/core/grip.ts` analog.
-- `src/grip_py/__init__.py` should re-export stable public symbols.
+- `src/grip_core/core/grip.py` is the `grip-core/src/core/grip.ts` analog.
+- `src/grip_core/__init__.py` should re-export stable public symbols.
 
 ## 5. Public API (Registry + Keys)
 ```python
@@ -143,12 +143,12 @@ No tap-related fields in registry:
 - no runtime graph references
 
 ## 8. Public Exports
-From `grip_py.__init__`:
+From `grip_core.__init__`:
 - `Grip`
 - `GripRegistry`
 - `DuplicateGrip`
 
-From `grip_py.core.__init__`:
+From `grip_core.core.__init__`:
 - same symbols for explicit core imports.
 
 ## 9. Test Plan (Registry Slice)

@@ -177,8 +177,8 @@ Verdict:
 ## 6. Recommended Architecture
 
 ### 6.1 Public Surface
-- `Drip[T]` in `grip_py.core.drip`.
-- `watch_drip(...)` in `grip_py.core.use_grip` for v1 async consumption.
+- `Drip[T]` in `grip_core.core.drip`.
+- `watch_drip(...)` in `grip_core.core.use_grip` for v1 async consumption.
 - `use_grip(...)`/`watch_grip(...)` remain deferred wrappers pending Grok integration.
 - `Grok.query(grip, ctx) -> Drip[T]` remains the canonical constructor/access path.
 
@@ -194,7 +194,7 @@ Verdict:
 
 ## 7. File Structure Proposal
 ```text
-grip-py/src/grip_py/core/
+grip-py/src/grip_core/core/
   drip.py
   use_grip.py
 ```
