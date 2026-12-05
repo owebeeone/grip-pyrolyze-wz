@@ -141,7 +141,7 @@ members:
     path: pyrolyze-qt6
     source_id: src_pyrolyze_qt6
     source_kind: git
-    commit: 6708004e3414a63e2096261d59d03049d9b0628d
+    commit: bfe1fa9a45f45ec1ae79d44b366b14478be07a22
     branch: main
     detached: false
     dirty: false
