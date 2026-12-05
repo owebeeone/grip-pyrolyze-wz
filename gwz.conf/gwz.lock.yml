@@ -51,7 +51,7 @@ members:
     path: grip-py-demo
     source_id: src_grip_py_demo
     source_kind: git
-    commit: 0121ab78904b11c8e1f947bc4dbbc3eddfd4f7c6
+    commit: d163cc3c18acfd465b2065e022c9c3d93f08de12
     branch: main
     detached: false
     dirty: false
