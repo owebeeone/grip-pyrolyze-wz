@@ -79,16 +79,16 @@ a quick win is wanted.
 - [x] `RT-6` (Blocker) — Runtime-context injection ignores the exported alias `PlainCallRuntimeContext`
 - [x] `RT-7` (Should fix) — User values whose `==` is not a bool crash every dirty check
 - [x] `RT-8` (Should fix) — "No deps" means different things for `use_effect` and `use_memo`
-- [ ] `RT-9` (Should fix) — One leaf `set_state` costs O(whole app)
+- [x] `RT-9` (Should fix) — One leaf `set_state` costs O(whole app)
 - [x] `RT-10` (Should fix) — `_queued_invalidations` grows by one entry per state update and is never read
 - [x] `RT-11` (Should fix) — A `@pyrolyze` container helper that owns a slot cannot be used twice in one component
-- [ ] `RT-12` (Should fix) — Public `RenderContext.walk_context_graph()` always raises
+- [x] `RT-12` (Should fix) — Public `RenderContext.walk_context_graph()` always raises
 - [x] `RT-13` (Should fix) — There is no root teardown; cleanups of a mounted tree run only on garbage collection
 - [x] `RT-14` (Should fix) — Hooks cannot be composed in a custom hook; `use_unmount` runs the first render's closure
 - [x] `RT-15` (Should fix) — The `pyrolyze` stub gives one misleading error for three different mistakes
 - [x] `RT-16` (Minor) — Two small error-handling faults
 - [x] `RT-17` (Minor) — The V1 reconciler leaks bindings when a reconcile fails midway
-- [ ] `RT-18` (Minor) — Undocumented behaviour switch and rollout vocabulary in user-facing errors
+- [x] `RT-18` (Minor) — Undocumented behaviour switch and rollout vocabulary in user-facing errors
 
 **pyrolyze compiler and import hook**
 
@@ -174,11 +174,11 @@ a quick win is wanted.
 **Cruft to remove**
 
 - [x] `CRUFT-1` — The legacy in-tree lifecycle modules
-- [ ] `CRUFT-2` — The rollout ladder is still the production class hierarchy
-- [ ] `CRUFT-3` — Old code paths that only tests can reach
-- [ ] `CRUFT-4` — Facade and state-manager split residue
+- [x] `CRUFT-2` — The rollout ladder is still the production class hierarchy
+- [x] `CRUFT-3` — Old code paths that only tests can reach
+- [x] `CRUFT-4` — Facade and state-manager split residue
 - [x] `CRUFT-5` — The switchable-surface shim and its markers
-- [ ] `CRUFT-6` — Individually dead symbols in the transactional layer
+- [x] `CRUFT-6` — Individually dead symbols in the transactional layer
 - [x] `CRUFT-7` — A second, test-only slot-call engine ships in the runtime and is exported
 - [x] `CRUFT-8` — Two copies of the V1 reconciler
 - [x] `CRUFT-9` — `runtime/drip.py` is an unannounced copy of grip-core's `Drip`
