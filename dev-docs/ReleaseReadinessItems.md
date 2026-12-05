@@ -131,8 +131,8 @@ a quick win is wanted.
 
 **pyrolyze-tk**
 
-- [ ] `TK-1` (Blocker) — 65 of 105 catalog kinds are `tkinter.tix`, removed in Python 3.13
-- [ ] `TK-2` (Should fix) — Several `TkUx` controls do not work
+- [x] `TK-1` (Blocker) — 65 of 105 catalog kinds are `tkinter.tix`, removed in Python 3.13
+- [x] `TK-2` (Should fix) — Several `TkUx` controls do not work
 - [x] `TK-3` (Should fix) — `NativeTkinterHost` renders into whichever Tk root was created first
 
 **grip-core-py**
@@ -177,12 +177,12 @@ a quick win is wanted.
 - [ ] `CRUFT-2` — The rollout ladder is still the production class hierarchy
 - [ ] `CRUFT-3` — Old code paths that only tests can reach
 - [ ] `CRUFT-4` — Facade and state-manager split residue
-- [ ] `CRUFT-5` — The switchable-surface shim and its markers
+- [x] `CRUFT-5` — The switchable-surface shim and its markers
 - [ ] `CRUFT-6` — Individually dead symbols in the transactional layer
-- [ ] `CRUFT-7` — A second, test-only slot-call engine ships in the runtime and is exported
+- [x] `CRUFT-7` — A second, test-only slot-call engine ships in the runtime and is exported
 - [x] `CRUFT-8` — Two copies of the V1 reconciler
-- [ ] `CRUFT-9` — `runtime/drip.py` is an unannounced copy of grip-core's `Drip`
-- [ ] `CRUFT-10` — Far more is exported than is supported, including aliases that are dead on arrival
+- [x] `CRUFT-9` — `runtime/drip.py` is an unannounced copy of grip-core's `Drip`
+- [x] `CRUFT-10` — Far more is exported than is supported, including aliases that are dead on arrival
 - [ ] `CRUFT-11` — Overlapping entry points and unreachable compiler code
 - [ ] `CRUFT-12` — 38 forwarding modules plus `_compat.py`
 - [ ] `CRUFT-13` — Test scaffolding ships in the wheel, including a second top-level package
@@ -205,7 +205,7 @@ a quick win is wanted.
 - [ ] `REL-2` — pyrolyze user docs lag the code
 - [ ] `REL-3` — pyrolyze metadata and dependency pins
 - [ ] `REL-4` — pyrolyze-qt6 and pyrolyze-tk README and metadata
-- [ ] `REL-5` — grip-core-py packaging and README
+- [x] `REL-5` — grip-core-py packaging and README
 - [ ] `REL-6` — No wheel ships `py.typed`
 - [ ] `REL-7` — The release gates do not test what the metadata promises
 - [x] `REL-8` — Tests read files outside `tests/`, and the sdist ships tests it cannot run
