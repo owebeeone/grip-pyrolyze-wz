@@ -116,7 +116,7 @@ a quick win is wanted.
 - [x] `ENG-5` (Should fix) — The generator's `load_learnings` imports through the legacy path and swallows every failure
 - [x] `ENG-6` (Should fix) — A successful catalog promotion leaves a backup that breaks the next build and the next promotion
 - [x] `ENG-7` (Should fix) — Value props drift from app state; Qt programmatic sets re-enter handlers
-- [ ] `ENG-8` (Minor) — Mount ops are resolved by trial and error, and by silently dropping ops
+- [x] `ENG-8` (Minor) — Mount ops are resolved by trial and error, and by silently dropping ops
 - [ ] `ENG-9` (Minor) — `from pyrolyze.unified import *` needs all three backends
 - [ ] `ENG-10` (Minor) — A user-doc example and a helper script no longer match the catalog
 
@@ -188,7 +188,7 @@ a quick win is wanted.
 - [ ] `CRUFT-13` — Test scaffolding ships in the wheel, including a second top-level package
 - [ ] `CRUFT-14` — `pyrolyze.backends.common` (`CoreUiLibrary`) is dead and was scheduled for deletion
 - [ ] `CRUFT-15` — A second, older engine and a never-imported source mirror
-- [ ] `CRUFT-16` — Unreferenced engine methods and spec fields that nothing reads
+- [x] `CRUFT-16` — Unreferenced engine methods and spec fields that nothing reads
 - [ ] `CRUFT-17` — Core's custom build backend and packaging rules are vestigial after the split
 - [ ] `CRUFT-18` — Duplicated examples and tracked files in an ignored directory
 - [x] `CRUFT-19` — Developer docs still describe the staged rollout as current
