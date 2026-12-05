@@ -139,17 +139,17 @@ a quick win is wanted.
 
 - [x] `GRIP-1` (Blocker) — Taps are never told a destination left
 - [x] `GRIP-2` (Blocker) — `TapMatcher` deadlocks the calling thread
-- [ ] `GRIP-3` (Blocker) — `AsyncTap` only works if the caller is inside a running asyncio loop
+- [x] `GRIP-3` (Blocker) — `AsyncTap` only works if the caller is inside a running asyncio loop
 - [x] `GRIP-4` (Blocker) — A retained drip is permanently dead after its subscriber count hits zero
-- [ ] `GRIP-5` (Should fix) — `AsyncStreamMultiTap` calls `loop.create_task` from a foreign thread
-- [ ] `GRIP-6` (Should fix) — `AsyncTap` treats a cancelled fetch as a success; `retry()` during a fetch does nothing
+- [x] `GRIP-5` (Should fix) — `AsyncStreamMultiTap` calls `loop.create_task` from a foreign thread
+- [x] `GRIP-6` (Should fix) — `AsyncTap` treats a cancelled fetch as a success; `retry()` during a fetch does nothing
 - [ ] `GRIP-7` (Should fix) — Reading a second grip from the same context re-runs `produce()`
 - [x] `GRIP-8` (Should fix) — A consumer that loses its provider keeps the old value
 - [x] `GRIP-9` (Should fix) — Graph nodes of collected contexts are never reaped
 - [ ] `GRIP-10` (Should fix) — Taps hold destination contexts strongly, so read-only consumers are never released
 - [x] `GRIP-11` (Should fix) — `BaseTap` loses a parameter value delivered while it binds its subscriptions
 - [x] `GRIP-12` (Should fix) — The shared loop thread reports ready before the loop runs
-- [ ] `GRIP-13` (Minor) — Errors vanish
+- [x] `GRIP-13` (Minor) — Errors vanish
 - [x] `GRIP-14` (Minor) — A second context with the same id silently detaches the first
 - [x] `GRIP-15` (Minor) — Test runs end with pending-task warnings
 
