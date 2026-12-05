@@ -69,7 +69,7 @@ members:
     path: grip-pyrolyze-examples
     source_id: src_grip_pyrolyze_examples
     source_kind: git
-    commit: 55b74f0451ea9ccc9cbba2346a53ff5c5e2cd6b2
+    commit: 39e648a7f69b4ded03cf092688f3c84f681286dc
     branch: main
     detached: false
     dirty: false
