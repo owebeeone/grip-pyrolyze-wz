@@ -74,7 +74,7 @@ a quick win is wanted.
 - [ ] `RT-1` (Blocker) — One exception during a flush permanently stops flush posting
 - [ ] `RT-2` (Blocker) — A setter called after its component unmounted makes the next flush raise
 - [x] `RT-3` (Blocker) — An off-thread store notification can leave a boundary queued with no flush posted
-- [ ] `RT-4` (Decision) — One raising effect disables the root for good
+- [x] `RT-4` (Decision) — One raising effect disables the root for good
 - [ ] `RT-5` (Blocker) — A state write during an open render pass is stored but never rendered
 - [ ] `RT-6` (Blocker) — Runtime-context injection ignores the exported alias `PlainCallRuntimeContext`
 - [ ] `RT-7` (Should fix) — User values whose `==` is not a bool crash every dirty check
@@ -86,7 +86,7 @@ a quick win is wanted.
 - [ ] `RT-13` (Should fix) — There is no root teardown; cleanups of a mounted tree run only on garbage collection
 - [ ] `RT-14` (Should fix) — Hooks cannot be composed in a custom hook; `use_unmount` runs the first render's closure
 - [ ] `RT-15` (Should fix) — The `pyrolyze` stub gives one misleading error for three different mistakes
-- [ ] `RT-16` (Minor) — Two small error-handling faults
+- [x] `RT-16` (Minor) — Two small error-handling faults
 - [ ] `RT-17` (Minor) — The V1 reconciler leaks bindings when a reconcile fails midway
 - [ ] `RT-18` (Minor) — Undocumented behaviour switch and rollout vocabulary in user-facing errors
 
@@ -137,21 +137,21 @@ a quick win is wanted.
 
 **grip-core-py**
 
-- [ ] `GRIP-1` (Blocker) — Taps are never told a destination left
-- [ ] `GRIP-2` (Blocker) — `TapMatcher` deadlocks the calling thread
+- [x] `GRIP-1` (Blocker) — Taps are never told a destination left
+- [x] `GRIP-2` (Blocker) — `TapMatcher` deadlocks the calling thread
 - [ ] `GRIP-3` (Blocker) — `AsyncTap` only works if the caller is inside a running asyncio loop
-- [ ] `GRIP-4` (Blocker) — A retained drip is permanently dead after its subscriber count hits zero
+- [x] `GRIP-4` (Blocker) — A retained drip is permanently dead after its subscriber count hits zero
 - [ ] `GRIP-5` (Should fix) — `AsyncStreamMultiTap` calls `loop.create_task` from a foreign thread
 - [ ] `GRIP-6` (Should fix) — `AsyncTap` treats a cancelled fetch as a success; `retry()` during a fetch does nothing
 - [ ] `GRIP-7` (Should fix) — Reading a second grip from the same context re-runs `produce()`
-- [ ] `GRIP-8` (Should fix) — A consumer that loses its provider keeps the old value
-- [ ] `GRIP-9` (Should fix) — Graph nodes of collected contexts are never reaped
+- [x] `GRIP-8` (Should fix) — A consumer that loses its provider keeps the old value
+- [x] `GRIP-9` (Should fix) — Graph nodes of collected contexts are never reaped
 - [ ] `GRIP-10` (Should fix) — Taps hold destination contexts strongly, so read-only consumers are never released
 - [x] `GRIP-11` (Should fix) — `BaseTap` loses a parameter value delivered while it binds its subscriptions
-- [ ] `GRIP-12` (Should fix) — The shared loop thread reports ready before the loop runs
+- [x] `GRIP-12` (Should fix) — The shared loop thread reports ready before the loop runs
 - [ ] `GRIP-13` (Minor) — Errors vanish
-- [ ] `GRIP-14` (Minor) — A second context with the same id silently detaches the first
-- [ ] `GRIP-15` (Minor) — Test runs end with pending-task warnings
+- [x] `GRIP-14` (Minor) — A second context with the same id silently detaches the first
+- [x] `GRIP-15` (Minor) — Test runs end with pending-task warnings
 
 **grip-pyrolyze**
 
@@ -173,7 +173,7 @@ a quick win is wanted.
 
 **Cruft to remove**
 
-- [ ] `CRUFT-1` — The legacy in-tree lifecycle modules
+- [x] `CRUFT-1` — The legacy in-tree lifecycle modules
 - [ ] `CRUFT-2` — The rollout ladder is still the production class hierarchy
 - [ ] `CRUFT-3` — Old code paths that only tests can reach
 - [ ] `CRUFT-4` — Facade and state-manager split residue
