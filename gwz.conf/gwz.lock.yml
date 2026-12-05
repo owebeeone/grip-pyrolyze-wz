@@ -65,15 +65,6 @@ members:
     detached: false
     dirty: false
     materialized: true
-  mem_grip_pyrolyze_examples:
-    path: grip-pyrolyze-examples
-    source_id: src_grip_pyrolyze_examples
-    source_kind: git
-    commit: 39e648a7f69b4ded03cf092688f3c84f681286dc
-    branch: main
-    detached: false
-    dirty: false
-    materialized: true
   mem_grip_react:
     path: grip-react
     source_id: src_grip_react
