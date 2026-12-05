@@ -209,8 +209,8 @@ a quick win is wanted.
 - [x] `REL-6` — No wheel ships `py.typed`
 - [x] `REL-7` — The release gates do not test what the metadata promises
 - [x] `REL-8` — Tests read files outside `tests/`, and the sdist ships tests it cannot run
-- [ ] `REL-9` — Leftover names from renames
-- [ ] `REL-10` — Attribution trailers in published history
+- [x] `REL-9` — Leftover names from renames
+- [x] `REL-10` — Attribution trailers in published history (decided D22: published history left unchanged)
 
 ## pyrolyze runtime
 
