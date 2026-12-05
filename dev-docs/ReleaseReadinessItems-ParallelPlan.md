@@ -4,28 +4,43 @@ Recorded: 2026-12-06. Status: proposed. Plan for working through
 [ReleaseReadinessItems.md](ReleaseReadinessItems.md) with as many agents in
 parallel as the file footprint allows. Paths are relative to the workspace root.
 
-The work is split into **lanes**. A lane is one agent working in its own
-`gwz local clone` of the workspace and owning a fixed set of files. Lanes that
-run at the same time never own the same file, so they merge back without
-conflicts. Lanes are grouped into three waves, but a lane may start as soon as
-the specific lanes it depends on have merged ("rolling waves"); the wave number
-is only the earliest point it can run.
+The work is split into **lanes**: a lane is the group of items one agent works
+through in order, owning a fixed set of files. Lanes run inside **slots**. A
+slot is one `gwz local clone` of the workspace, with everything on `main`, that
+hosts several agents at once: at most one agent per member repository. Member
+repositories are separate Git repositories, so agents in different repositories
+of the same slot do not interfere. A slot is needed only to run two agents in
+the *same* repository at the same time, so the number of slots is the highest
+number of concurrent agents in any one repository, not the number of lanes.
 
-| Wave | Lanes | Purpose |
-| --- | --- | --- |
-| 0 | integrator only | owner decisions, verify already-fixed items, pilot one lane |
-| 1 | 19 (L01–L19) | bug fixes, each with a red regression test first |
-| 2 | 10 (L20–L29) | refactors and cruft removal on files wave 1 fixed; catalog regeneration; API follow-ups |
-| 3 | 10 (L30a–L38) + integrator | packaging, docs, release hygiene, per repository |
+Lanes are grouped into three waves, but a lane may start as soon as the
+specific lanes it depends on have merged ("rolling waves"); the wave number is
+only the earliest point it can run.
 
-Peak concurrency is 19 agents in wave 1. With rolling waves, wave 2 lanes
-overlap the tail of wave 1, so 20 or more agents can be active at once.
+| Wave | Lanes | Slots | Purpose |
+| --- | --- | --- | --- |
+| 0 | integrator only | 1 (pilot) | owner decisions, verify already-fixed items, pilot one slot |
+| 1 | 19 (L01–L19), 17 agents at once | 10 | bug fixes, each with a red regression test first |
+| 2 | 10 (L20–L29) | 7 | refactors and cruft removal on files wave 1 fixed; catalog regeneration; API follow-ups |
+| 3 | 10 (L30a–L38) + integrator | 5, then 1 for the docs lane | packaging, docs, release hygiene, per repository |
+
+Disk: the workspace is about 3.9 GB, of which about 3.6 GB is virtual
+environments and build output, so a slot costs about 4 GB. Ten slots need
+about 40 GB; the volume had 324 GB free when this plan was written.
 
 ## Principles
 
-- **Lane isolation.** Each lane works in `../grip-pyrolyze-wz-<lane>`, created
-  with `gwz local clone`. Nothing is edited in the main workspace except by the
-  integrator.
+- **Slot isolation.** Agents work in slots (`../grip-pyrolyze-wz-<slot>`,
+  created with `gwz local clone`), all on `main`, with no lane branches. A slot
+  hosts at most one agent per repository. Nothing is edited in the main
+  workspace except by the integrator.
+- **Dependent repositories never share a slot with their dependency's agent.**
+  `pyrolyze-qt6`, `pyrolyze-tk`, `grip-pyrolyze` and `grip-py-demo` run their
+  tests against the slot's copy of `pyrolyze` (and `grip-pyrolyze` and
+  `grip-py-demo` against its `grip-py`). An agent in one of those repositories
+  is placed in a slot where nobody is editing the repositories it depends on, so
+  it never tests against half-finished work. `pyrolyze` and `grip-py` do not
+  depend on each other and can share a slot.
 - **Strict file ownership.** A lane edits only the files listed as its own. If
   it finds it needs another file, it stops and reports to the integrator rather
   than editing it. New regression tests go in files the lane owns, or in new
@@ -93,11 +108,14 @@ integrator re-runs the check and ticks the box; no lane needed.
 
 ### 0.3 Pilot
 
-Run L07 (docs only, lowest risk) first, alone, through the full integration
-protocol below: create the lane, rebuild its environments, commit, merge back
-with `gwz merge --remote`, gate, record the lock, dispose. Confirm how
-`gwz merge --remote` treats the lane's lock file before starting the other 18
-lanes. Then take a snapshot: `gwz snapshot rr-wave1-start`.
+Run L07 (docs only, lowest risk) first, alone, in its slot `rr-w1-s10`, through
+the full integration protocol below: create the slot, rebuild its environments,
+commit, merge back with `gwz merge --remote`, gate, record the lock, dispose.
+Confirm two things before starting the other slots: how `gwz merge --remote`
+treats the slot's lock file, and whether it merges a slot while another agent in
+that slot still has uncommitted work. If it refuses, slots are merged only when
+all their agents are at a commit boundary. Then take a snapshot:
+`gwz snapshot rr-wave1-start`.
 
 ## Lanes
 
@@ -174,6 +192,64 @@ engine lanes. If L20 runs long, split it after CRUFT-2 merges: CRUFT-3/CRUFT-4
 then proceed as one lane and CRUFT-6/RT-12/RT-18 wait for them, since all three
 touch `_support.py` and `context_lifecycle.py`.
 
+## Slots
+
+Each slot is a fresh `gwz local clone` of the main workspace taken when its
+first lane starts, so it already contains everything merged so far. Lanes in
+the same slot and the same repository run one after another (shown with →);
+lanes in different repositories of a slot run at the same time. A slot is
+merged back when its lanes finish, then disposed; the next wave uses new slots.
+
+### Wave 1 — 10 slots, 17 agents at once
+
+| Slot | `pyrolyze` | `grip-py` | `pyrolyze-qt6` | `pyrolyze-tk` | `grip-pyrolyze` | `grip-py-demo` |
+| --- | --- | --- | --- | --- | --- | --- |
+| `rr-w1-s1` | L01 | L15 | | | | |
+| `rr-w1-s2` | L02 | L16 | | | | |
+| `rr-w1-s3` | L03 | | | | | |
+| `rr-w1-s4` | L08 | L17 | | | | |
+| `rr-w1-s5` | L09 | | | | | |
+| `rr-w1-s6` | L10 | | | | | |
+| `rr-w1-s7` | L11 | | | | | |
+| `rr-w1-s8` | L12 (also its `pyrolyze_tools/` copies in qt6 and tk) | | (L12) | (L12) | | |
+| `rr-w1-s9` | L04 → L05 → L06 | | | | | |
+| `rr-w1-s10` | L07 (pilot) | | L13 | L14 | L18 | L19 |
+
+L03 has `rr-w1-s3` to itself because its RT-6 check runs `grip-pyrolyze`,
+which imports the slot's `grip-py`. `rr-w1-s10` hosts the dependent
+repositories. After the pilot, nobody edits
+`pyrolyze` or `grip-py` in it, so L13, L14, L18 and L19 test against the merged
+`main` versions. L12 is the only agent in its slot because it edits files in
+three repositories. To use fewer slots, fold `rr-w1-s5` into `rr-w1-s9`'s queue
+(L09 after L06); the cost is a longer queue in that slot.
+
+### Wave 2 — 7 slots, 10 agents at once
+
+| Slot | `pyrolyze` | `grip-py` | `pyrolyze-qt6` | `pyrolyze-tk` | `grip-pyrolyze` + `grip-py-demo` |
+| --- | --- | --- | --- | --- | --- |
+| `rr-w2-s1` | L20 | L28 | | | |
+| `rr-w2-s2` | L21 | | | | |
+| `rr-w2-s3` | L22 | | | | |
+| `rr-w2-s4` | L23 | | | | |
+| `rr-w2-s5` | L24 | | | | |
+| `rr-w2-s6` | L25 | | | | |
+| `rr-w2-s7` | | | L26 | L27 | L29 |
+
+### Wave 3 — 5 slots, then the docs slot
+
+| Slot | `pyrolyze` | `grip-py` | `pyrolyze-qt6` | `pyrolyze-tk` | `grip-pyrolyze` | `grip-py-demo` |
+| --- | --- | --- | --- | --- | --- | --- |
+| `rr-w3-s1` | L30a | L36 | | | | |
+| `rr-w3-s2` | L30b | | | | | |
+| `rr-w3-s3` | L32 (also qt6 and tk) | | (L32) | (L32) | | |
+| `rr-w3-s4` | | | L33 | L34 | L37 | L38 |
+| `rr-w3-s5` | L35 (also qt6 and tk), after L30a, L33 and L34 merge | | (L35) | (L35) | | |
+| `rr-w3-s6` | L31, after every other `pyrolyze` lane merges | | | | | |
+
+Create `rr-w3-s4` only after `rr-w3-s3` (L32) merges, so L33 and L34 start from
+a `main` that already has the legacy hosts removed; L37 and L38 are small and
+lose little by waiting.
+
 ## Hot-file ownership map
 
 Files touched by more than one item. A file is owned by exactly one lane at a
@@ -223,72 +299,77 @@ time; the order shows how ownership passes.
 
 ## Integration protocol
 
-### Creating a lane (integrator)
+### Creating a slot (integrator)
 
 ```sh
-gwz local clone rr-L01 ../grip-pyrolyze-wz-rr-L01 --owner rr-plan --wait 120
+gwz local clone rr-w1-s1 ../grip-pyrolyze-wz-rr-w1-s1 --owner rr-plan --wait 120
 ```
 
-The clone is verbatim, so it copies every `.venv` and build directory. Two
-consequences:
+Everything in the slot stays on `main`; no branches are created. The clone is
+verbatim, so it copies every `.venv` and build directory (about 4 GB per slot).
+Editable installs in a copied `.venv` still import the main workspace's
+sources, so tests in the slot would test the wrong code. Before any agent
+starts, rebuild the environment of every repository the slot's lanes touch or
+test against, inside the slot:
 
-- **Disk.** Check the workspace size first and cap concurrent lanes to what the
-  disk holds; delete a lane's copied `build/`, `dist/` and `node_modules/`
-  directories after cloning if space is tight.
-- **Environments point at the main workspace.** Editable installs in a copied
-  `.venv` import the main workspace's sources, so tests in the lane would test
-  the wrong code. In every repo the lane touches, delete the copied `.venv`
-  and rebuild it inside the lane before writing any test:
+```sh
+cd ../grip-pyrolyze-wz-rr-w1-s1/pyrolyze
+rm -rf .venv && uv sync --frozen --all-groups
+.venv/Scripts/python.exe -c "import pyrolyze; print(pyrolyze.__file__)"   # must print a path inside the slot
+```
 
-  ```sh
-  cd ../grip-pyrolyze-wz-rr-L01/pyrolyze
-  rm -rf .venv && uv sync --frozen --all-groups
-  .venv/Scripts/python.exe -c "import pyrolyze; print(pyrolyze.__file__)"   # must print a path inside the lane
-  ```
+### Working in a slot (lane agent)
 
-### Working in a lane (lane agent)
-
-1. Read the lane brief, `dev-docs/ReleaseReadinessItems.md` for its items, and
-   the repo's `AGENTS.md`.
-2. For each item in order: red test, confirm it fails, fix, focused tests,
-   full suite of every repo the lane touches.
-3. Commit per item per repo:
+1. Work only in your lane's repository inside the slot; other agents may be
+   working in the slot's other repositories at the same time.
+2. Read the lane brief, `dev-docs/ReleaseReadinessItems.md` for its items, and
+   the repository's `AGENTS.md`.
+3. For each item in order: red test, confirm it fails, fix, focused tests,
+   full suite of every repository the lane touches.
+4. Commit per item per repository, on `main`:
    `gwz --target mem_<repo> commit -m "<subject citing the item ID>"`.
-   Leave the lane's root (`gwz.conf/`) uncommitted unless the pilot shows
+   Never commit the slot's root (`gwz.conf/`) unless the pilot shows
    `gwz merge --remote` needs it.
-4. Report to the integrator: commits, tests run with results, files touched
+5. Report to the integrator: commits, tests run with results, files touched
    outside the owned list (should be none), any pyproject request, any default
-   applied for an unanswered decision.
+   applied for an unanswered decision. A lane queued after yours in the same
+   repository of the slot then starts.
 
-### Merging a lane (integrator, in the main workspace)
+### Merging a slot (integrator, in the main workspace)
+
+When every lane in a slot is done (or, if the pilot allows, whenever its agents
+are at a commit boundary):
 
 ```sh
-gwz merge --remote rr-L01 --dry-run
-gwz merge --remote rr-L01
+gwz merge --remote rr-w1-s1 --dry-run
+gwz merge --remote rr-w1-s1
 ```
 
-Then run the gate for every repo the lane touched (below). On a conflict, stop:
-a conflict means the ownership map was wrong; run `gwz merge --abort` and
-resolve it by sequencing the two lanes, not by hand-merging.
+Then run the gate for every repository the slot changed (below). On a
+conflict, stop: a conflict means the ownership map was wrong; run
+`gwz merge --abort` and resolve it by sequencing the two lanes, not by
+hand-merging.
 
 After the gate passes:
 
 ```sh
 gwz capture
-gwz commit --target @root -m "Record <lane> commits in the workspace lock"
+gwz commit --target @root -m "Record <slot> lane commits in the workspace lock"
 ```
 
-Tick the lane's items in `dev-docs/ReleaseReadinessItems.md` (only the
+Tick the slot's items in `dev-docs/ReleaseReadinessItems.md` (only the
 integrator edits that file, so the checkboxes never conflict), commit that in
-the root with the lock, and dispose of the lane:
+the root with the lock, and dispose of the slot:
 
 ```sh
-gwz local dispose rr-L01
+gwz local dispose rr-w1-s1
 ```
 
-Merge lanes one at a time, in dependency order: grip-py lanes, pyrolyze lanes,
-backend lanes, grip-pyrolyze, demo. Push at the end of each wave (or after a
-batch of merges) and snapshot:
+Merge slots one at a time. Within a wave, merge slots carrying `grip-py` and
+`pyrolyze` work first, then the slot with the dependent repositories, whose
+lanes re-run their suites if `pyrolyze` or `grip-py` changed on `main` since
+their slot was created. Push at the end of each wave (or after a batch of
+merges) and snapshot:
 
 ```sh
 gwz push --identity <your SSH key>
@@ -358,7 +439,7 @@ failure latch.
   `runtime/context_state_lcm/effect_binding.py`; new test files only.
 - Red tests: the RT-5, RT-6, RT-7, RT-8 and RT-14 reproductions; for RT-6 also
   a real render calling `grip_pyrolyze.use_grip(G)` without `ctx` (run from the
-  grip-pyrolyze venv in the lane).
+  grip-pyrolyze venv in the slot).
 - Done: six commits; pyrolyze, backend and bridge gates green.
 
 **L04 `rt-trace-appctx` (pyrolyze).** RT-16: unknown trace channels ignored with
@@ -659,9 +740,10 @@ and `pyproject.toml` description. Owns `README.md`, `pyproject.toml`,
 
 | Risk | Mitigation |
 | --- | --- |
-| Copied `.venv` files make a lane test the main workspace | Rebuild environments in every lane and check `pyrolyze.__file__` before the first test |
-| Disk exhaustion from 19 verbatim clones | Measure first; cap concurrency; delete build output in lanes |
-| `gwz merge --remote` behaves differently from the plan (lock handling, root commits) | Pilot L07 alone first and adjust the protocol |
+| Copied `.venv` files make a slot test the main workspace | Rebuild environments in every slot and check `pyrolyze.__file__` before the first test |
+| Disk: up to 10 slots of about 4 GB each | 324 GB free when planned; check free space before each wave; fold small slots into queues (as noted under Slots) if space is short |
+| A dependent repository tests against half-finished `pyrolyze` or `grip-py` work | Dependent-repository lanes only run in slots where nobody edits their dependencies |
+| `gwz merge --remote` behaves differently from the plan (lock handling, root commits, slots with work still in progress) | Pilot L07 alone first and adjust the protocol |
 | Ownership map misses a file and two lanes conflict | Lanes report out-of-list edits instead of making them; integrator aborts and sequences the two lanes |
 | L20 is long and blocks docs | Split after CRUFT-2 as described under Critical path; L31 can start on non-runtime docs earlier |
 | Export trimming (L21, L28) breaks a sibling repo | Lanes grep sibling repos for every removed name; pyrolyze changes gate the backend, bridge and demo suites |
