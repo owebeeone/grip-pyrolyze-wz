@@ -51,7 +51,7 @@ members:
     path: grip-py-demo
     source_id: src_grip_py_demo
     source_kind: git
-    commit: 25b6ccbc91d683a5e2cbd4e548c06803f7557d15
+    commit: 0121ab78904b11c8e1f947bc4dbbc3eddfd4f7c6
     branch: main
     detached: false
     dirty: false
@@ -60,7 +60,7 @@ members:
     path: grip-pyrolyze
     source_id: src_grip_pyrolyze
     source_kind: git
-    commit: 45f2c07147cec0a243c4a7759d37b54846bce5e5
+    commit: 260c92275e313058f3614031caa917bc92c8d8d1
     branch: main
     detached: false
     dirty: false
@@ -114,7 +114,7 @@ members:
     path: pyrolyze
     source_id: src_pyrolyze
     source_kind: git
-    commit: e1a6d15c7604fa347365d30da91add8c5cf804de
+    commit: 956753987db7f1746ac33ff6112ad4ef466241bd
     branch: main
     detached: false
     dirty: false

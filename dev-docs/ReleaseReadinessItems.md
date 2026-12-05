@@ -189,7 +189,7 @@ a quick win is wanted.
 - [x] `CRUFT-14` — `pyrolyze.backends.common` (`CoreUiLibrary`) is dead and was scheduled for deletion
 - [x] `CRUFT-15` — A second, older engine and a never-imported source mirror
 - [x] `CRUFT-16` — Unreferenced engine methods and spec fields that nothing reads
-- [ ] `CRUFT-17` — Core's custom build backend and packaging rules are vestigial after the split
+- [x] `CRUFT-17` — Core's custom build backend and packaging rules are vestigial after the split
 - [x] `CRUFT-18` — Duplicated examples and tracked files in an ignored directory
 - [x] `CRUFT-19` — Developer docs still describe the staged rollout as current
 - [x] `CRUFT-20` — The wheels ship generator data and a stale generated catalog
@@ -201,13 +201,13 @@ a quick win is wanted.
 
 **Release hygiene**
 
-- [ ] `REL-1` — The pyrolyze README is the PyPI page and is stale
+- [x] `REL-1` — The pyrolyze README is the PyPI page and is stale
 - [ ] `REL-2` — pyrolyze user docs lag the code
-- [ ] `REL-3` — pyrolyze metadata and dependency pins
+- [x] `REL-3` — pyrolyze metadata and dependency pins
 - [x] `REL-4` — pyrolyze-qt6 and pyrolyze-tk README and metadata
 - [x] `REL-5` — grip-core-py packaging and README
-- [ ] `REL-6` — No wheel ships `py.typed`
-- [ ] `REL-7` — The release gates do not test what the metadata promises
+- [x] `REL-6` — No wheel ships `py.typed`
+- [x] `REL-7` — The release gates do not test what the metadata promises
 - [x] `REL-8` — Tests read files outside `tests/`, and the sdist ships tests it cannot run
 - [ ] `REL-9` — Leftover names from renames
 - [ ] `REL-10` — Attribution trailers in published history
