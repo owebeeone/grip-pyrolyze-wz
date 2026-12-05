@@ -185,16 +185,16 @@ a quick win is wanted.
 - [x] `CRUFT-10` — Far more is exported than is supported, including aliases that are dead on arrival
 - [x] `CRUFT-11` — Overlapping entry points and unreachable compiler code
 - [x] `CRUFT-12` — 38 forwarding modules plus `_compat.py`
-- [ ] `CRUFT-13` — Test scaffolding ships in the wheel, including a second top-level package
+- [x] `CRUFT-13` — Test scaffolding ships in the wheel, including a second top-level package
 - [x] `CRUFT-14` — `pyrolyze.backends.common` (`CoreUiLibrary`) is dead and was scheduled for deletion
-- [ ] `CRUFT-15` — A second, older engine and a never-imported source mirror
+- [x] `CRUFT-15` — A second, older engine and a never-imported source mirror
 - [x] `CRUFT-16` — Unreferenced engine methods and spec fields that nothing reads
 - [ ] `CRUFT-17` — Core's custom build backend and packaging rules are vestigial after the split
 - [x] `CRUFT-18` — Duplicated examples and tracked files in an ignored directory
 - [x] `CRUFT-19` — Developer docs still describe the staged rollout as current
-- [ ] `CRUFT-20` — The wheels ship generator data and a stale generated catalog
+- [x] `CRUFT-20` — The wheels ship generator data and a stale generated catalog
 - [x] `CRUFT-21` — `legacy_host.py` is the frozen v1 semantic host and should not ship as public API
-- [ ] `CRUFT-22` — `pyrolyze_tools/` is triplicated
+- [x] `CRUFT-22` — `pyrolyze_tools/` is triplicated
 - [x] `CRUFT-23` — Unused code and over-wide exports
 - [x] `CRUFT-24` — Copied modules and dead code in `grip-py-demo`
 - [ ] `CRUFT-25` — `grip-pyrolyze-examples` is superseded, and harmful if published
@@ -204,7 +204,7 @@ a quick win is wanted.
 - [ ] `REL-1` — The pyrolyze README is the PyPI page and is stale
 - [ ] `REL-2` — pyrolyze user docs lag the code
 - [ ] `REL-3` — pyrolyze metadata and dependency pins
-- [ ] `REL-4` — pyrolyze-qt6 and pyrolyze-tk README and metadata
+- [x] `REL-4` — pyrolyze-qt6 and pyrolyze-tk README and metadata
 - [x] `REL-5` — grip-core-py packaging and README
 - [ ] `REL-6` — No wheel ships `py.typed`
 - [ ] `REL-7` — The release gates do not test what the metadata promises
