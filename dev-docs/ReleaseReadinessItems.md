@@ -73,7 +73,7 @@ a quick win is wanted.
 
 - [ ] `RT-1` (Blocker) — One exception during a flush permanently stops flush posting
 - [ ] `RT-2` (Blocker) — A setter called after its component unmounted makes the next flush raise
-- [ ] `RT-3` (Blocker) — An off-thread store notification can leave a boundary queued with no flush posted
+- [x] `RT-3` (Blocker) — An off-thread store notification can leave a boundary queued with no flush posted
 - [ ] `RT-4` (Decision) — One raising effect disables the root for good
 - [ ] `RT-5` (Blocker) — A state write during an open render pass is stored but never rendered
 - [ ] `RT-6` (Blocker) — Runtime-context injection ignores the exported alias `PlainCallRuntimeContext`
@@ -147,7 +147,7 @@ a quick win is wanted.
 - [ ] `GRIP-8` (Should fix) — A consumer that loses its provider keeps the old value
 - [ ] `GRIP-9` (Should fix) — Graph nodes of collected contexts are never reaped
 - [ ] `GRIP-10` (Should fix) — Taps hold destination contexts strongly, so read-only consumers are never released
-- [ ] `GRIP-11` (Should fix) — `BaseTap` loses a parameter value delivered while it binds its subscriptions
+- [x] `GRIP-11` (Should fix) — `BaseTap` loses a parameter value delivered while it binds its subscriptions
 - [ ] `GRIP-12` (Should fix) — The shared loop thread reports ready before the loop runs
 - [ ] `GRIP-13` (Minor) — Errors vanish
 - [ ] `GRIP-14` (Minor) — A second context with the same id silently detaches the first
@@ -168,7 +168,7 @@ a quick win is wanted.
 - [ ] `DEMO-1` (Should fix) — One failed fetch blanks the weather for 30 minutes
 - [ ] `DEMO-2` (Should fix) — The network stub fixture misses the pyrolyze demo
 - [ ] `DEMO-3` (Should fix) — The lock and the README do not match the project
-- [ ] `DEMO-4` (Should fix) — The test suite is flaky
+- [x] `DEMO-4` (Should fix) — The test suite is flaky
 - [ ] `DEMO-5` (Should fix) — Both demos fail under asyncio debug mode
 
 **Cruft to remove**
@@ -191,7 +191,7 @@ a quick win is wanted.
 - [ ] `CRUFT-16` — Unreferenced engine methods and spec fields that nothing reads
 - [ ] `CRUFT-17` — Core's custom build backend and packaging rules are vestigial after the split
 - [ ] `CRUFT-18` — Duplicated examples and tracked files in an ignored directory
-- [ ] `CRUFT-19` — Developer docs still describe the staged rollout as current
+- [x] `CRUFT-19` — Developer docs still describe the staged rollout as current
 - [ ] `CRUFT-20` — The wheels ship generator data and a stale generated catalog
 - [ ] `CRUFT-21` — `legacy_host.py` is the frozen v1 semantic host and should not ship as public API
 - [ ] `CRUFT-22` — `pyrolyze_tools/` is triplicated
@@ -208,7 +208,7 @@ a quick win is wanted.
 - [ ] `REL-5` — grip-core-py packaging and README
 - [ ] `REL-6` — No wheel ships `py.typed`
 - [ ] `REL-7` — The release gates do not test what the metadata promises
-- [ ] `REL-8` — Tests read files outside `tests/`, and the sdist ships tests it cannot run
+- [x] `REL-8` — Tests read files outside `tests/`, and the sdist ships tests it cannot run
 - [ ] `REL-9` — Leftover names from renames
 - [ ] `REL-10` — Attribution trailers in published history
 
