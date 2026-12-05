@@ -2,5 +2,5 @@
 # Commit this together with gwz.yml and gwz.lock.yml — git must move all three.
 schema: gwz.conf-integrity/v0
 files:
-  gwz.conf/gwz.lock.yml: sha256:9aeb74078da238a5dca291c9e8ab9dd87fb0d0e6d3b7e3f71a93eda3db4abde9
+  gwz.conf/gwz.lock.yml: sha256:79adea56602e3b4f28bd10875aa09b08221fdeb588ddefa4fc02d506080350cf
   gwz.conf/gwz.yml: sha256:bbd58eb0861d51434f55e3c37f352ba6380a0d905c5c6374a584c3d43fe728c9
