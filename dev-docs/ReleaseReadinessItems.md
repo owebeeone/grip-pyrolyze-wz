@@ -87,7 +87,7 @@ a quick win is wanted.
 - [x] `RT-14` (Should fix) — Hooks cannot be composed in a custom hook; `use_unmount` runs the first render's closure
 - [x] `RT-15` (Should fix) — The `pyrolyze` stub gives one misleading error for three different mistakes
 - [x] `RT-16` (Minor) — Two small error-handling faults
-- [ ] `RT-17` (Minor) — The V1 reconciler leaks bindings when a reconcile fails midway
+- [x] `RT-17` (Minor) — The V1 reconciler leaks bindings when a reconcile fails midway
 - [ ] `RT-18` (Minor) — Undocumented behaviour switch and rollout vocabulary in user-facing errors
 
 **pyrolyze compiler and import hook**
@@ -95,17 +95,17 @@ a quick win is wanted.
 - [x] `CMP-1` (Blocker) — Dirty tracking follows only single-name assignments in the same block, so the UI goes stale
 - [x] `CMP-2` (Blocker) — A bare `return` in a component is silently deleted
 - [x] `CMP-3` (Blocker) — Half the compiler's diagnostics are swallowed and become `Exception: pyrolyze compiler failed`
-- [ ] `CMP-4` (Should fix) — The import hook compiles `ast.unparse` text, so line numbers are wrong in every marked module
-- [ ] `CMP-5` (Should fix) — Lowering depends on the runtime state of imported modules, but the cache key does not
+- [x] `CMP-4` (Should fix) — The import hook compiles `ast.unparse` text, so line numbers are wrong in every marked module
+- [x] `CMP-5` (Should fix) — Lowering depends on the runtime state of imported modules, but the cache key does not
 - [x] `CMP-6` (Should fix) — Component calls are recognised only for bare names from the same module or an absolute `from` import
-- [ ] `CMP-7` (Should fix) — Hash-based, sourceless or zipped bytecode bypasses the transform
+- [x] `CMP-7` (Should fix) — Hash-based, sourceless or zipped bytecode bypasses the transform
 - [x] `CMP-8` (Should fix) — Positional-only parameters produce a wrong private signature
 - [x] `CMP-9` (Should fix) — Generated names collide with class scope and with user variables
 - [x] `CMP-10` (Should fix) — The detector rejects valid code by attribute name and inside nested plain functions
-- [ ] `CMP-11` (Should fix) — Marked modules silently get `from __future__ import annotations`
-- [ ] `CMP-12` (Should fix) — Cache writes are not robust
-- [ ] `CMP-13` (Should fix) — Installing pyrolyze changes every pytest run and every import in the environment
-- [ ] `CMP-14` (Minor) — Kernel selection falls back to the newest kernel
+- [x] `CMP-11` (Should fix) — Marked modules silently get `from __future__ import annotations`
+- [x] `CMP-12` (Should fix) — Cache writes are not robust
+- [x] `CMP-13` (Should fix) — Installing pyrolyze changes every pytest run and every import in the environment
+- [x] `CMP-14` (Minor) — Kernel selection falls back to the newest kernel
 
 **pyrolyze mount engine**
 
@@ -180,7 +180,7 @@ a quick win is wanted.
 - [ ] `CRUFT-5` — The switchable-surface shim and its markers
 - [ ] `CRUFT-6` — Individually dead symbols in the transactional layer
 - [ ] `CRUFT-7` — A second, test-only slot-call engine ships in the runtime and is exported
-- [ ] `CRUFT-8` — Two copies of the V1 reconciler
+- [x] `CRUFT-8` — Two copies of the V1 reconciler
 - [ ] `CRUFT-9` — `runtime/drip.py` is an unannounced copy of grip-core's `Drip`
 - [ ] `CRUFT-10` — Far more is exported than is supported, including aliases that are dead on arrival
 - [ ] `CRUFT-11` — Overlapping entry points and unreachable compiler code
