@@ -92,15 +92,15 @@ a quick win is wanted.
 
 **pyrolyze compiler and import hook**
 
-- [ ] `CMP-1` (Blocker) — Dirty tracking follows only single-name assignments in the same block, so the UI goes stale
-- [ ] `CMP-2` (Blocker) — A bare `return` in a component is silently deleted
+- [x] `CMP-1` (Blocker) — Dirty tracking follows only single-name assignments in the same block, so the UI goes stale
+- [x] `CMP-2` (Blocker) — A bare `return` in a component is silently deleted
 - [x] `CMP-3` (Blocker) — Half the compiler's diagnostics are swallowed and become `Exception: pyrolyze compiler failed`
 - [ ] `CMP-4` (Should fix) — The import hook compiles `ast.unparse` text, so line numbers are wrong in every marked module
 - [ ] `CMP-5` (Should fix) — Lowering depends on the runtime state of imported modules, but the cache key does not
-- [ ] `CMP-6` (Should fix) — Component calls are recognised only for bare names from the same module or an absolute `from` import
+- [x] `CMP-6` (Should fix) — Component calls are recognised only for bare names from the same module or an absolute `from` import
 - [ ] `CMP-7` (Should fix) — Hash-based, sourceless or zipped bytecode bypasses the transform
-- [ ] `CMP-8` (Should fix) — Positional-only parameters produce a wrong private signature
-- [ ] `CMP-9` (Should fix) — Generated names collide with class scope and with user variables
+- [x] `CMP-8` (Should fix) — Positional-only parameters produce a wrong private signature
+- [x] `CMP-9` (Should fix) — Generated names collide with class scope and with user variables
 - [x] `CMP-10` (Should fix) — The detector rejects valid code by attribute name and inside nested plain functions
 - [ ] `CMP-11` (Should fix) — Marked modules silently get `from __future__ import annotations`
 - [ ] `CMP-12` (Should fix) — Cache writes are not robust
@@ -109,13 +109,13 @@ a quick win is wanted.
 
 **pyrolyze mount engine**
 
-- [ ] `ENG-1` (Blocker) — Per-child mount options collapse onto the first sibling, and option changes are never applied
-- [ ] `ENG-2` (Blocker) — Children that swap or shift between keyed single-child mounts (grid cells) vanish
-- [ ] `ENG-3` (Blocker) — In-place replacement disposes too early, orphans the old subtree, and leaves stale state
-- [ ] `ENG-4` (Should fix) — An omitted keyed mount parameter is filled with its signature placeholder and passed to the toolkit
-- [ ] `ENG-5` (Should fix) — The generator's `load_learnings` imports through the legacy path and swallows every failure
-- [ ] `ENG-6` (Should fix) — A successful catalog promotion leaves a backup that breaks the next build and the next promotion
-- [ ] `ENG-7` (Should fix) — Value props drift from app state; Qt programmatic sets re-enter handlers
+- [x] `ENG-1` (Blocker) — Per-child mount options collapse onto the first sibling, and option changes are never applied
+- [x] `ENG-2` (Blocker) — Children that swap or shift between keyed single-child mounts (grid cells) vanish
+- [x] `ENG-3` (Blocker) — In-place replacement disposes too early, orphans the old subtree, and leaves stale state
+- [x] `ENG-4` (Should fix) — An omitted keyed mount parameter is filled with its signature placeholder and passed to the toolkit
+- [x] `ENG-5` (Should fix) — The generator's `load_learnings` imports through the legacy path and swallows every failure
+- [x] `ENG-6` (Should fix) — A successful catalog promotion leaves a backup that breaks the next build and the next promotion
+- [x] `ENG-7` (Should fix) — Value props drift from app state; Qt programmatic sets re-enter handlers
 - [ ] `ENG-8` (Minor) — Mount ops are resolved by trial and error, and by silently dropping ops
 - [ ] `ENG-9` (Minor) — `from pyrolyze.unified import *` needs all three backends
 - [ ] `ENG-10` (Minor) — A user-doc example and a helper script no longer match the catalog
@@ -143,10 +143,10 @@ a quick win is wanted.
 - [x] `GRIP-4` (Blocker) — A retained drip is permanently dead after its subscriber count hits zero
 - [x] `GRIP-5` (Should fix) — `AsyncStreamMultiTap` calls `loop.create_task` from a foreign thread
 - [x] `GRIP-6` (Should fix) — `AsyncTap` treats a cancelled fetch as a success; `retry()` during a fetch does nothing
-- [ ] `GRIP-7` (Should fix) — Reading a second grip from the same context re-runs `produce()`
+- [x] `GRIP-7` (Should fix) — Reading a second grip from the same context re-runs `produce()`
 - [x] `GRIP-8` (Should fix) — A consumer that loses its provider keeps the old value
 - [x] `GRIP-9` (Should fix) — Graph nodes of collected contexts are never reaped
-- [ ] `GRIP-10` (Should fix) — Taps hold destination contexts strongly, so read-only consumers are never released
+- [x] `GRIP-10` (Should fix) — Taps hold destination contexts strongly, so read-only consumers are never released
 - [x] `GRIP-11` (Should fix) — `BaseTap` loses a parameter value delivered while it binds its subscriptions
 - [x] `GRIP-12` (Should fix) — The shared loop thread reports ready before the loop runs
 - [x] `GRIP-13` (Minor) — Errors vanish
@@ -158,9 +158,9 @@ a quick win is wanted.
 - [x] `GP-1` (Blocker) — The ambient-context hooks always raise inside a component
 - [x] `GP-2` (Blocker) — `push_grip_context` cannot work even with `GP-1` fixed
 - [x] `GP-3` (Blocker) — `import grip_pyrolyze` fails in a fresh interpreter
-- [ ] `GP-4` (Should fix) — The session cannot be installed through public API, and importing has side effects
-- [ ] `GP-5` (Should fix) — Names and signatures that will be hard to change after 0.1.0
-- [ ] `GP-6` (Should fix) — README and guide describe behaviour the code does not have
+- [x] `GP-4` (Should fix) — The session cannot be installed through public API, and importing has side effects
+- [x] `GP-5` (Should fix) — Names and signatures that will be hard to change after 0.1.0
+- [x] `GP-6` (Should fix) — README and guide describe behaviour the code does not have
 - [ ] `GP-7` (Should fix) — Packaging details to settle before final
 
 **Demo**
@@ -195,7 +195,7 @@ a quick win is wanted.
 - [ ] `CRUFT-20` — The wheels ship generator data and a stale generated catalog
 - [ ] `CRUFT-21` — `legacy_host.py` is the frozen v1 semantic host and should not ship as public API
 - [ ] `CRUFT-22` — `pyrolyze_tools/` is triplicated
-- [ ] `CRUFT-23` — Unused code and over-wide exports
+- [x] `CRUFT-23` — Unused code and over-wide exports
 - [x] `CRUFT-24` — Copied modules and dead code in `grip-py-demo`
 - [ ] `CRUFT-25` — `grip-pyrolyze-examples` is superseded, and harmful if published
 
