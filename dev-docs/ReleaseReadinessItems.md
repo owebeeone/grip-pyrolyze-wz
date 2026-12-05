@@ -71,8 +71,8 @@ a quick win is wanted.
 
 **pyrolyze runtime**
 
-- [ ] `RT-1` (Blocker) — One exception during a flush permanently stops flush posting
-- [ ] `RT-2` (Blocker) — A setter called after its component unmounted makes the next flush raise
+- [x] `RT-1` (Blocker) — One exception during a flush permanently stops flush posting
+- [x] `RT-2` (Blocker) — A setter called after its component unmounted makes the next flush raise
 - [x] `RT-3` (Blocker) — An off-thread store notification can leave a boundary queued with no flush posted
 - [x] `RT-4` (Decision) — One raising effect disables the root for good
 - [ ] `RT-5` (Blocker) — A state write during an open render pass is stored but never rendered
@@ -80,10 +80,10 @@ a quick win is wanted.
 - [ ] `RT-7` (Should fix) — User values whose `==` is not a bool crash every dirty check
 - [ ] `RT-8` (Should fix) — "No deps" means different things for `use_effect` and `use_memo`
 - [ ] `RT-9` (Should fix) — One leaf `set_state` costs O(whole app)
-- [ ] `RT-10` (Should fix) — `_queued_invalidations` grows by one entry per state update and is never read
-- [ ] `RT-11` (Should fix) — A `@pyrolyze` container helper that owns a slot cannot be used twice in one component
+- [x] `RT-10` (Should fix) — `_queued_invalidations` grows by one entry per state update and is never read
+- [x] `RT-11` (Should fix) — A `@pyrolyze` container helper that owns a slot cannot be used twice in one component
 - [ ] `RT-12` (Should fix) — Public `RenderContext.walk_context_graph()` always raises
-- [ ] `RT-13` (Should fix) — There is no root teardown; cleanups of a mounted tree run only on garbage collection
+- [x] `RT-13` (Should fix) — There is no root teardown; cleanups of a mounted tree run only on garbage collection
 - [ ] `RT-14` (Should fix) — Hooks cannot be composed in a custom hook; `use_unmount` runs the first render's closure
 - [ ] `RT-15` (Should fix) — The `pyrolyze` stub gives one misleading error for three different mistakes
 - [x] `RT-16` (Minor) — Two small error-handling faults
@@ -94,14 +94,14 @@ a quick win is wanted.
 
 - [ ] `CMP-1` (Blocker) — Dirty tracking follows only single-name assignments in the same block, so the UI goes stale
 - [ ] `CMP-2` (Blocker) — A bare `return` in a component is silently deleted
-- [ ] `CMP-3` (Blocker) — Half the compiler's diagnostics are swallowed and become `Exception: pyrolyze compiler failed`
+- [x] `CMP-3` (Blocker) — Half the compiler's diagnostics are swallowed and become `Exception: pyrolyze compiler failed`
 - [ ] `CMP-4` (Should fix) — The import hook compiles `ast.unparse` text, so line numbers are wrong in every marked module
 - [ ] `CMP-5` (Should fix) — Lowering depends on the runtime state of imported modules, but the cache key does not
 - [ ] `CMP-6` (Should fix) — Component calls are recognised only for bare names from the same module or an absolute `from` import
 - [ ] `CMP-7` (Should fix) — Hash-based, sourceless or zipped bytecode bypasses the transform
 - [ ] `CMP-8` (Should fix) — Positional-only parameters produce a wrong private signature
 - [ ] `CMP-9` (Should fix) — Generated names collide with class scope and with user variables
-- [ ] `CMP-10` (Should fix) — The detector rejects valid code by attribute name and inside nested plain functions
+- [x] `CMP-10` (Should fix) — The detector rejects valid code by attribute name and inside nested plain functions
 - [ ] `CMP-11` (Should fix) — Marked modules silently get `from __future__ import annotations`
 - [ ] `CMP-12` (Should fix) — Cache writes are not robust
 - [ ] `CMP-13` (Should fix) — Installing pyrolyze changes every pytest run and every import in the environment
@@ -124,8 +124,8 @@ a quick win is wanted.
 
 - [ ] `QT-1` (Blocker) — Most keyword params advertised by the generated `CQ*` functions are rejected at mount
 - [ ] `QT-2` (Blocker) — Only 4 of 105 kinds can deliver an event
-- [ ] `QT-3` (Blocker) — Non-`QWidget` mountables are never disposed
-- [ ] `QT-4` (Blocker) — Any remount inside a grid or form layout crashes the render
+- [x] `QT-3` (Blocker) — Non-`QWidget` mountables are never disposed
+- [x] `QT-4` (Blocker) — Any remount inside a grid or form layout crashes the render
 - [ ] `QT-5` (Should fix) — Several `QtUx` controls do not work
 - [ ] `QT-6` (Minor) — Small faults in `legacy_host.py`
 
@@ -133,7 +133,7 @@ a quick win is wanted.
 
 - [ ] `TK-1` (Blocker) — 65 of 105 catalog kinds are `tkinter.tix`, removed in Python 3.13
 - [ ] `TK-2` (Should fix) — Several `TkUx` controls do not work
-- [ ] `TK-3` (Should fix) — `NativeTkinterHost` renders into whichever Tk root was created first
+- [x] `TK-3` (Should fix) — `NativeTkinterHost` renders into whichever Tk root was created first
 
 **grip-core-py**
 
@@ -155,9 +155,9 @@ a quick win is wanted.
 
 **grip-pyrolyze**
 
-- [ ] `GP-1` (Blocker) — The ambient-context hooks always raise inside a component
-- [ ] `GP-2` (Blocker) — `push_grip_context` cannot work even with `GP-1` fixed
-- [ ] `GP-3` (Blocker) — `import grip_pyrolyze` fails in a fresh interpreter
+- [x] `GP-1` (Blocker) — The ambient-context hooks always raise inside a component
+- [x] `GP-2` (Blocker) — `push_grip_context` cannot work even with `GP-1` fixed
+- [x] `GP-3` (Blocker) — `import grip_pyrolyze` fails in a fresh interpreter
 - [ ] `GP-4` (Should fix) — The session cannot be installed through public API, and importing has side effects
 - [ ] `GP-5` (Should fix) — Names and signatures that will be hard to change after 0.1.0
 - [ ] `GP-6` (Should fix) — README and guide describe behaviour the code does not have
@@ -165,9 +165,9 @@ a quick win is wanted.
 
 **Demo**
 
-- [ ] `DEMO-1` (Should fix) — One failed fetch blanks the weather for 30 minutes
-- [ ] `DEMO-2` (Should fix) — The network stub fixture misses the pyrolyze demo
-- [ ] `DEMO-3` (Should fix) — The lock and the README do not match the project
+- [x] `DEMO-1` (Should fix) — One failed fetch blanks the weather for 30 minutes
+- [x] `DEMO-2` (Should fix) — The network stub fixture misses the pyrolyze demo
+- [x] `DEMO-3` (Should fix) — The lock and the README do not match the project
 - [x] `DEMO-4` (Should fix) — The test suite is flaky
 - [ ] `DEMO-5` (Should fix) — Both demos fail under asyncio debug mode
 
@@ -196,7 +196,7 @@ a quick win is wanted.
 - [ ] `CRUFT-21` — `legacy_host.py` is the frozen v1 semantic host and should not ship as public API
 - [ ] `CRUFT-22` — `pyrolyze_tools/` is triplicated
 - [ ] `CRUFT-23` — Unused code and over-wide exports
-- [ ] `CRUFT-24` — Copied modules and dead code in `grip-py-demo`
+- [x] `CRUFT-24` — Copied modules and dead code in `grip-py-demo`
 - [ ] `CRUFT-25` — `grip-pyrolyze-examples` is superseded, and harmful if published
 
 **Release hygiene**
