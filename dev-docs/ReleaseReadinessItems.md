@@ -117,17 +117,17 @@ a quick win is wanted.
 - [x] `ENG-6` (Should fix) — A successful catalog promotion leaves a backup that breaks the next build and the next promotion
 - [x] `ENG-7` (Should fix) — Value props drift from app state; Qt programmatic sets re-enter handlers
 - [x] `ENG-8` (Minor) — Mount ops are resolved by trial and error, and by silently dropping ops
-- [ ] `ENG-9` (Minor) — `from pyrolyze.unified import *` needs all three backends
-- [ ] `ENG-10` (Minor) — A user-doc example and a helper script no longer match the catalog
+- [x] `ENG-9` (Minor) — `from pyrolyze.unified import *` needs all three backends
+- [x] `ENG-10` (Minor) — A user-doc example and a helper script no longer match the catalog
 
 **pyrolyze-qt6**
 
-- [ ] `QT-1` (Blocker) — Most keyword params advertised by the generated `CQ*` functions are rejected at mount
-- [ ] `QT-2` (Blocker) — Only 4 of 105 kinds can deliver an event
+- [x] `QT-1` (Blocker) — Most keyword params advertised by the generated `CQ*` functions are rejected at mount
+- [x] `QT-2` (Blocker) — Only 4 of 105 kinds can deliver an event
 - [x] `QT-3` (Blocker) — Non-`QWidget` mountables are never disposed
 - [x] `QT-4` (Blocker) — Any remount inside a grid or form layout crashes the render
-- [ ] `QT-5` (Should fix) — Several `QtUx` controls do not work
-- [ ] `QT-6` (Minor) — Small faults in `legacy_host.py`
+- [x] `QT-5` (Should fix) — Several `QtUx` controls do not work
+- [x] `QT-6` (Minor) — Small faults in `legacy_host.py`
 
 **pyrolyze-tk**
 
@@ -161,7 +161,7 @@ a quick win is wanted.
 - [x] `GP-4` (Should fix) — The session cannot be installed through public API, and importing has side effects
 - [x] `GP-5` (Should fix) — Names and signatures that will be hard to change after 0.1.0
 - [x] `GP-6` (Should fix) — README and guide describe behaviour the code does not have
-- [ ] `GP-7` (Should fix) — Packaging details to settle before final
+- [x] `GP-7` (Should fix) — Packaging details to settle before final
 
 **Demo**
 
@@ -169,7 +169,7 @@ a quick win is wanted.
 - [x] `DEMO-2` (Should fix) — The network stub fixture misses the pyrolyze demo
 - [x] `DEMO-3` (Should fix) — The lock and the README do not match the project
 - [x] `DEMO-4` (Should fix) — The test suite is flaky
-- [ ] `DEMO-5` (Should fix) — Both demos fail under asyncio debug mode
+- [x] `DEMO-5` (Should fix) — Both demos fail under asyncio debug mode
 
 **Cruft to remove**
 
@@ -183,17 +183,17 @@ a quick win is wanted.
 - [x] `CRUFT-8` — Two copies of the V1 reconciler
 - [x] `CRUFT-9` — `runtime/drip.py` is an unannounced copy of grip-core's `Drip`
 - [x] `CRUFT-10` — Far more is exported than is supported, including aliases that are dead on arrival
-- [ ] `CRUFT-11` — Overlapping entry points and unreachable compiler code
-- [ ] `CRUFT-12` — 38 forwarding modules plus `_compat.py`
+- [x] `CRUFT-11` — Overlapping entry points and unreachable compiler code
+- [x] `CRUFT-12` — 38 forwarding modules plus `_compat.py`
 - [ ] `CRUFT-13` — Test scaffolding ships in the wheel, including a second top-level package
-- [ ] `CRUFT-14` — `pyrolyze.backends.common` (`CoreUiLibrary`) is dead and was scheduled for deletion
+- [x] `CRUFT-14` — `pyrolyze.backends.common` (`CoreUiLibrary`) is dead and was scheduled for deletion
 - [ ] `CRUFT-15` — A second, older engine and a never-imported source mirror
 - [x] `CRUFT-16` — Unreferenced engine methods and spec fields that nothing reads
 - [ ] `CRUFT-17` — Core's custom build backend and packaging rules are vestigial after the split
-- [ ] `CRUFT-18` — Duplicated examples and tracked files in an ignored directory
+- [x] `CRUFT-18` — Duplicated examples and tracked files in an ignored directory
 - [x] `CRUFT-19` — Developer docs still describe the staged rollout as current
 - [ ] `CRUFT-20` — The wheels ship generator data and a stale generated catalog
-- [ ] `CRUFT-21` — `legacy_host.py` is the frozen v1 semantic host and should not ship as public API
+- [x] `CRUFT-21` — `legacy_host.py` is the frozen v1 semantic host and should not ship as public API
 - [ ] `CRUFT-22` — `pyrolyze_tools/` is triplicated
 - [x] `CRUFT-23` — Unused code and over-wide exports
 - [x] `CRUFT-24` — Copied modules and dead code in `grip-py-demo`
