@@ -1,6 +1,6 @@
 # Release Readiness Items
 
-Recorded: 2026-12-05. Status: open. This is the item list from a release code
+Recorded: 2026-12-05. Status: resolved 2026-12-06 (all 113 items closed; release candidates not yet cut). This is the item list from a release code
 review of `pyrolyze`, `pyrolyze-qt6`, `pyrolyze-tk`, `grip-py`
 (`grip-core-py`), `grip-pyrolyze` and the demo (`grip-py-demo`, with a look at
 `grip-pyrolyze-examples`). Paths are relative to the workspace root.
@@ -197,7 +197,7 @@ a quick win is wanted.
 - [x] `CRUFT-22` — `pyrolyze_tools/` is triplicated
 - [x] `CRUFT-23` — Unused code and over-wide exports
 - [x] `CRUFT-24` — Copied modules and dead code in `grip-py-demo`
-- [ ] `CRUFT-25` — `grip-pyrolyze-examples` is superseded, and harmful if published
+- [x] `CRUFT-25` — `grip-pyrolyze-examples` is superseded, and harmful if published
 
 **Release hygiene**
 
