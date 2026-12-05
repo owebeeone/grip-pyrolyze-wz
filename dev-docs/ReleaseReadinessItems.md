@@ -202,7 +202,7 @@ a quick win is wanted.
 **Release hygiene**
 
 - [x] `REL-1` — The pyrolyze README is the PyPI page and is stale
-- [ ] `REL-2` — pyrolyze user docs lag the code
+- [x] `REL-2` — pyrolyze user docs lag the code
 - [x] `REL-3` — pyrolyze metadata and dependency pins
 - [x] `REL-4` — pyrolyze-qt6 and pyrolyze-tk README and metadata
 - [x] `REL-5` — grip-core-py packaging and README
