@@ -150,7 +150,7 @@ members:
     path: pyrolyze-tk
     source_id: src_pyrolyze_tk
     source_kind: git
-    commit: 542c71d58aae96739660ca58dfb71a30f0ff3978
+    commit: 36c504829a8649a4098fc66207c5851752eb371b
     branch: main
     detached: false
     dirty: false
