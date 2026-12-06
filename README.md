@@ -1,27 +1,30 @@
 # grip-pyrolyze-wz
 
 GWZ development workspace for GRIP, Pyrolyze, Astichi, YIDL, and YIDL lifecycle.
-Member directories are ordinary, self-contained Git repositories, not submodules.
+The canonical workspace is hosted at `owebeeone/grip-pyrolyze-wz`. GWZ tracks
+the coordinated member revisions in `gwz.conf/gwz.lock.yml`. Each member is a
+self-contained Git repository with its own history and remote.
 
-## Migration Status
+For the original transition from the submodule layout, see
+[the migration verification record](dev-docs/GWZMigration.md).
 
-This workspace was copied from the existing development checkout using APFS
-copy-on-write and converted locally. The original remains the fallback.
-Repository history, branches, tags, staged changes, and unfinished work were
-preserved. The migration is committed locally; it has not been pushed.
+## Python 0.1.0 release
 
-Read [the migration verification record](dev-docs/GWZMigration.md) before accepting
-the migration or publishing it. The root still has the original `grip-dev`
-remote; a publication destination must be decided before pushing. Initial GWZ
-configuration is committed and available for GWZ local-clone lanes.
+The release includes [PyRolyze](https://pypi.org/project/pyrolyze/0.1.0/),
+the [Qt](https://pypi.org/project/pyrolyze-qt6/0.1.0/) and
+[Tkinter](https://pypi.org/project/pyrolyze-tk/0.1.0/) backends,
+[GRIP for Python](https://pypi.org/project/grip-core-py/0.1.0/), and
+the [GRIP integration](https://pypi.org/project/grip-pyrolyze/0.1.0/).
+See the [PyRolyze release notes](https://github.com/owebeeone/pyrolyze/releases/tag/v0.1.0),
+the [GRIP quickstart](https://github.com/owebeeone/pyrolyze/blob/main/docs/user/GRIP_Quickstart.md)
+and the [GRIP demo](https://github.com/owebeeone/grip-py-demo).
+AppKit and Dear PyGui are works in progress.
 
 ## Workspace Commands
 
-Activate the workspace environment to select the current Rust GWZ CLI ahead
-of the stale Python launcher, or invoke `.venv/bin/gwz` directly:
+With the GWZ CLI installed, run these commands from the workspace root:
 
 ```sh
-source .venv/bin/activate
 gwz ls --local
 gwz status
 gwz diff
