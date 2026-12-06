@@ -123,7 +123,7 @@ members:
     path: pyrolyze-dearpygui
     source_id: src_pyrolyze_dearpygui
     source_kind: git
-    commit: 180a80cdd9222a4fae161e532b4d58f7de6357a8
+    commit: b8a44ec20de9d9c9ce1e109212e22030bbb8dfa3
     branch: main
     detached: false
     dirty: false
