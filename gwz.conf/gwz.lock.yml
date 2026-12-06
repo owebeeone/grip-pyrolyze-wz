@@ -105,7 +105,7 @@ members:
     path: pyrolyze
     source_id: src_pyrolyze
     source_kind: git
-    commit: f53493ae6b2b8cf194879100474d4b4ac7c77563
+    commit: 46345f6bd9e589b0b23b06f365ca225ba7abb066
     branch: main
     detached: false
     dirty: false
