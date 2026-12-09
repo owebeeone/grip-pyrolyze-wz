@@ -42,7 +42,7 @@ members:
     path: grip-py
     source_id: src_grip_py
     source_kind: git
-    commit: aa3a9e29c0eaa2c3b2482f337ef112d7cbdfccc2
+    commit: f2687bd2b9a557e9b634029d5bb6190a189ffe1f
     branch: main
     detached: false
     dirty: false
