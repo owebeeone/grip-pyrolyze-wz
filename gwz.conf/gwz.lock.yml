@@ -105,7 +105,7 @@ members:
     path: pyrolyze
     source_id: src_pyrolyze
     source_kind: git
-    commit: f6221105a6a49b7cbadd4b7bbd46fad4c93d16f6
+    commit: 988395f57ed45c7f2a412b64e85b0b92a693f352
     branch: main
     detached: false
     dirty: false
@@ -132,7 +132,7 @@ members:
     path: pyrolyze-qt6
     source_id: src_pyrolyze_qt6
     source_kind: git
-    commit: f13218be60d3e3cb853ca06c558cd764bca4ae96
+    commit: 5ab783fa59728b7de0e5f1dc11ef2a8b25e24f59
     branch: main
     detached: false
     dirty: false
@@ -141,7 +141,7 @@ members:
     path: pyrolyze-tk
     source_id: src_pyrolyze_tk
     source_kind: git
-    commit: 1cf725143e2a5897d5a8bf593126789fc7c01b22
+    commit: bef81a99b1ba996b6f677f86743e65598ed79b8d
     branch: main
     detached: false
     dirty: false
