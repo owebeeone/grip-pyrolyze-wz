@@ -114,7 +114,7 @@ members:
     path: pyrolyze-appkit
     source_id: src_pyrolyze_appkit
     source_kind: git
-    commit: 6cee7fe30ac874e3e474889923f201ec89a93112
+    commit: 5a53a3019e6eba00d8edc04412b4a79594e23049
     branch: main
     detached: false
     dirty: false
