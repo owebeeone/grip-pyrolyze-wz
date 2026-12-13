@@ -1,0 +1,15 @@
+# Magic Tabs redesign review remediation
+
+Both reviewers returned NO-GO on design revision `ea47e45c54736536844f7cf5b23e41aefaf2b7d2`. They independently found gaps in the return from a floating window, renewal of drag ownership, and exposure checks for overlapping Tk strokes from the same cue. The corrections use the existing controller and native Toolkit APIs. This patch revises the design and its feasibility evidence. Implementation remains conditional on both design reviewers returning GO. [Consistency review](MagicTabsResponsiveAndDropRedesign-ReviewConsistency.md) · [Safety review](MagicTabsResponsiveAndDropRedesign-ReviewSafety.md)
+
+| Findings | Disposition and closure |
+| --- | --- |
+| Consistency P2-1 and Safety P2-4 | Specify detach and re-dock separately. Validate ownership of the current floating host and consume it once. Place the returning tab into each initialized profile using its recorded home or that profile's fallback. For explicit move or split, override the active profile only. Test from both wide and collapsed layouts and exercise a stale window callback. |
+| Consistency P2-2 | Preserve the empty-pane route with a registered pane, no strip, and its receiving outline. Verify an ordinary move and a cover over only its outline through both mounted adapters. |
+| Consistency P2-3 and Safety P2-1 | Use a pending, one-shot release tied to the current gesture. A newer press, cancellation, or attachment invalidation revokes it. The normal cue clear leaves that pending authorization live. Test the fresh-press and focus-loss interleavings and an ordinary one-commit control. |
+| Consistency P2-4 and Safety P2-2 | Partition Tk outline strokes into disjoint rectangles and preserve the complete stack during native input lookup. Extend the feasibility probe to a full split with one-pixel covers and the existing unobstructed layout. Use mounted controls for release and reused marker generations during implementation. |
+| Safety P2-3 | Define half-open native containment and continuous edge distances through the last fractional point. Preserve the old integer edge threshold and tie order. Add inside, boundary, outside, and role-crossing tests to production acceptance. |
+| Safety P2-5 | Check visible, foreground, same-process AppKit windows for overlap with required screen-space strokes. Keep an attached, transparent drawing view when clearing a cue for queued delivery. Exercise an owned cover away from the pointer and the unobstructed retained-overlay path in the feasibility probe. Run all three cover timings in the mounted acceptance fixture. |
+| Consistency P3-1 | Initialize a named profile on first visit from the outgoing live docked order and placement preferences. An initialized profile retains its own order. Test reorder before first shrink and after a profile is remembered. |
+
+The planned changes target the shared Magic Tabs module and the AppKit and Tk adapters on `main`. Release line and level remain unassigned. Qt, Admin, GRIP, and the native hosts serve as references. The AppKit nested-root shutdown deferral remains in effect.
