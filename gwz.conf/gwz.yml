@@ -297,3 +297,15 @@ members:
     url: git@github.com:owebeeone/pyrolyze-appkit.git
     fetch: true
     push: true
+- id: mem_pyrolyze_gryth
+  path: pyrolyze-gryth
+  type: git
+  source_id: src_pyrolyze_gryth
+  active: true
+  desired:
+    branch: main
+  remotes:
+  - name: origin
+    url: git@github.com:owebeeone/pyrolyze-gryth.git
+    fetch: true
+    push: true
