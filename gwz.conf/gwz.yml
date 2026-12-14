@@ -309,3 +309,15 @@ members:
     url: git@github.com:owebeeone/pyrolyze-gryth.git
     fetch: true
     push: true
+- id: mem_pyrolyze_graph
+  path: pyrolyze-graph
+  type: git
+  source_id: src_pyrolyze_graph
+  active: true
+  desired:
+    branch: main
+  remotes:
+  - name: origin
+    url: git@github.com:owebeeone/pyrolyze-graph.git
+    fetch: true
+    push: true
