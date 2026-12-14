@@ -51,7 +51,7 @@ members:
     path: grip-py-demo
     source_id: src_grip_py_demo
     source_kind: git
-    commit: 493710d753a0a73ddd5486a3e3f580c104a88ce0
+    commit: b5f80734050479432aa7d15f5603131675209ce5
     branch: main
     detached: false
     dirty: false
@@ -114,7 +114,7 @@ members:
     path: pyrolyze-appkit
     source_id: src_pyrolyze_appkit
     source_kind: git
-    commit: 4cc8540070c86d330dd257b5e0bbe5457a0d227e
+    commit: 8010dbfe5c0f36de602fb7eade3aa6ce8c3f4f85
     branch: main
     detached: false
     dirty: false
@@ -132,7 +132,7 @@ members:
     path: pyrolyze-gryth
     source_id: src_pyrolyze_gryth
     source_kind: git
-    commit: 9a55b9287b0bf93c0314749f5f5256f9000cf20d
+    commit: c7866d8fb8d6dc9fe5b0699e19d2a0a8b6bb8741
     branch: main
     detached: false
     dirty: false
@@ -141,7 +141,7 @@ members:
     path: pyrolyze-qt6
     source_id: src_pyrolyze_qt6
     source_kind: git
-    commit: c0b153db39c666160c4aeecafda5bfcf8664e593
+    commit: a3618a7c208321f633b297c24b90fdf96d29daa5
     branch: main
     detached: false
     dirty: false
@@ -150,7 +150,7 @@ members:
     path: pyrolyze-tk
     source_id: src_pyrolyze_tk
     source_kind: git
-    commit: b11e407f07440c497a8a9d39231bdc23f958ce6f
+    commit: c49dd0614ce77e6ef9eae9d7cc59788706a603f5
     branch: main
     detached: false
     dirty: false
