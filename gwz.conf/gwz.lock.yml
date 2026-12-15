@@ -11,6 +11,14 @@ members:
     detached: false
     dirty: false
     materialized: true
+  mem_gadren:
+    path: gadren
+    source_id: src_gadren
+    source_kind: git
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
   mem_glade_decl_ts:
     path: glade-decl-ts
     source_id: src_glade_decl_ts
