@@ -327,5 +327,9 @@ members:
   source_id: src_gadren
   active: true
   desired:
-    local_only: true
-  remotes: []
+    branch: main
+  remotes:
+  - name: origin
+    url: https://github.com/owebeeone/gadren.git
+    fetch: true
+    push: true
