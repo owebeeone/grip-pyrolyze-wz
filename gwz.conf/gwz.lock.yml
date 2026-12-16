@@ -222,7 +222,7 @@ members:
     path: yidl-resource-mgr
     source_id: src_yidl_resource_mgr
     source_kind: git
-    commit: c09c6747669dd13c153623368317edc58bf6753d
+    commit: fd1236e730ab44b32f4b77b02bd068da999efb24
     branch: main
     detached: false
     dirty: false
