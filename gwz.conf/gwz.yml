@@ -333,3 +333,11 @@ members:
     url: https://github.com/owebeeone/gadren.git
     fetch: true
     push: true
+- id: mem_yidl_resource_mgr
+  path: yidl-resource-mgr
+  type: git
+  source_id: src_yidl_resource_mgr
+  active: true
+  desired:
+    branch: main
+  remotes: []

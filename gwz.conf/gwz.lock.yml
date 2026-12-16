@@ -218,6 +218,15 @@ members:
     detached: false
     dirty: false
     materialized: true
+  mem_yidl_resource_mgr:
+    path: yidl-resource-mgr
+    source_id: src_yidl_resource_mgr
+    source_kind: git
+    commit: 12ebada49e7c592e42dba3d1224e31b4a94cecde
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
   mem_yidl_undoable:
     path: yidl_undoable
     source_id: src_yidl_undoable
