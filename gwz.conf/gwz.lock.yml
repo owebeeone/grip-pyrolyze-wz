@@ -6,7 +6,7 @@ members:
     path: astichi
     source_id: src_astichi
     source_kind: git
-    commit: 4015098e9c7f00f9e355d4a39636a7cb606340e8
+    commit: 2065d33094e007883a1dc71888aa6d92da8b9e13
     branch: main
     detached: false
     dirty: false
