@@ -6,7 +6,16 @@ members:
     path: astichi
     source_id: src_astichi
     source_kind: git
-    commit: ed8dce8680a0f4ff84ceec6b50b5de4fd086cd83
+    commit: 4015098e9c7f00f9e355d4a39636a7cb606340e8
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
+  mem_astichi_lean:
+    path: astichi-lean
+    source_id: src_astichi_lean
+    source_kind: git
+    commit: 535e57d85abc2b2c1d90146c3d16c5a4452c5588
     branch: main
     detached: false
     dirty: false
@@ -15,7 +24,7 @@ members:
     path: gadren
     source_id: src_gadren
     source_kind: git
-    commit: 82e2d2feaff38cd7417c2716c2a3d984250e1b4d
+    commit: d9aa504665f57392bbe12080c51d898de92f0809
     branch: main
     detached: false
     dirty: false
@@ -186,7 +195,7 @@ members:
     path: yidl
     source_id: src_yidl
     source_kind: git
-    commit: f1ef88fb1ec6217f13391caf08d8a23bf153c11d
+    commit: c338b0caa798145c2a49bcffcb6f04e924fa62fd
     branch: main
     detached: false
     dirty: false
@@ -204,7 +213,7 @@ members:
     path: yidl-dataclass
     source_id: src_yidl_dataclass
     source_kind: git
-    commit: 0946db681fd69b1b2ce26e7cb0958c45eaefd567
+    commit: 8b112f5956c7c61ef668d9030b3895fae4c0291c
     branch: main
     detached: false
     dirty: false
@@ -222,7 +231,7 @@ members:
     path: yidl-resource-mgr
     source_id: src_yidl_resource_mgr
     source_kind: git
-    commit: fd1236e730ab44b32f4b77b02bd068da999efb24
+    commit: c21ac790f5b99b90b4990e61f44920d12b54f505
     branch: main
     detached: false
     dirty: false

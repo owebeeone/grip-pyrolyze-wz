@@ -340,4 +340,16 @@ members:
   active: true
   desired:
     branch: main
+  remotes:
+  - name: origin
+    url: https://github.com/owebeeone/yidl-resource-mgr.git
+    fetch: true
+    push: true
+- id: mem_astichi_lean
+  path: astichi-lean
+  type: git
+  source_id: src_astichi_lean
+  active: true
+  desired:
+    local_only: true
   remotes: []
