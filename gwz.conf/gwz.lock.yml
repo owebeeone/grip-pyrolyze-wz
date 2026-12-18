@@ -6,7 +6,7 @@ members:
     path: astichi
     source_id: src_astichi
     source_kind: git
-    commit: 2065d33094e007883a1dc71888aa6d92da8b9e13
+    commit: cecabbc77c3d3069050018dacba732f528377835
     branch: main
     detached: false
     dirty: false
@@ -15,10 +15,10 @@ members:
     path: astichi-lean
     source_id: src_astichi_lean
     source_kind: git
-    commit: 535e57d85abc2b2c1d90146c3d16c5a4452c5588
+    commit: 47cb1ee76912352149802fd8b09c3ab6f3389fbe
     branch: main
     detached: false
-    dirty: false
+    dirty: true
     materialized: true
   mem_gadren:
     path: gadren
@@ -34,6 +34,15 @@ members:
     source_id: src_glade_decl_ts
     source_kind: git
     commit: 15323d2d0d52236054652e9ed476d231f1e90c9c
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
+  mem_glial_py:
+    path: glial-py
+    source_id: src_glial_py
+    source_kind: git
+    commit: 0e2713ea573ae064e88b61c88768225ad11df39e
     branch: main
     detached: false
     dirty: false

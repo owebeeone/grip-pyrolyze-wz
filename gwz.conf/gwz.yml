@@ -353,3 +353,15 @@ members:
   desired:
     local_only: true
   remotes: []
+- id: mem_glial_py
+  path: glial-py
+  type: git
+  source_id: src_glial_py
+  active: true
+  desired:
+    branch: main
+  remotes:
+  - name: origin
+    url: git@github.com:owebeeone/glial-py.git
+    fetch: true
+    push: true
