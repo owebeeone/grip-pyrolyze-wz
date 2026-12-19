@@ -333,3 +333,15 @@ members:
     url: https://github.com/owebeeone/gadren.git
     fetch: true
     push: true
+- id: mem_glial_py
+  path: glial-py
+  type: git
+  source_id: src_glial_py
+  active: true
+  desired:
+    branch: codex/glial-taut-0121
+  remotes:
+  - name: origin
+    url: git@github.com:owebeeone/glial-py.git
+    fetch: true
+    push: true

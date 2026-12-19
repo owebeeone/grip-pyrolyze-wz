@@ -29,6 +29,15 @@ members:
     detached: false
     dirty: false
     materialized: true
+  mem_glial_py:
+    path: glial-py
+    source_id: src_glial_py
+    source_kind: git
+    commit: 8ae157702f9e0fd6871cf86aa56e21eb2948c76f
+    branch: codex/glial-taut-0121
+    detached: false
+    dirty: false
+    materialized: true
   mem_grip_core:
     path: grip-core
     source_id: src_grip_core
