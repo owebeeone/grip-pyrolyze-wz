@@ -42,7 +42,7 @@ members:
     path: glial-py
     source_id: src_glial_py
     source_kind: git
-    commit: 2ef951ea29075ed00b05cc4e295b0134be2752bc
+    commit: 8ae157702f9e0fd6871cf86aa56e21eb2948c76f
     branch: main
     detached: false
     dirty: false
