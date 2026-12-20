@@ -371,5 +371,9 @@ members:
   source_id: src_pyrolyze_tty
   active: true
   desired:
-    local_only: true
-  remotes: []
+    branch: main
+  remotes:
+  - name: origin
+    url: git@github.com:owebeeone/pyrolyze-tty.git
+    fetch: true
+    push: true
