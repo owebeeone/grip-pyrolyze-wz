@@ -15,7 +15,7 @@ members:
     path: gadren
     source_id: src_gadren
     source_kind: git
-    commit: 82e2d2feaff38cd7417c2716c2a3d984250e1b4d
+    commit: a3c1ea906a873587538935eb03fa4525cdaace27
     branch: main
     detached: false
     dirty: false
