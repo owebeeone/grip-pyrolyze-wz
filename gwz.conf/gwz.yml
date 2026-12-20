@@ -333,3 +333,15 @@ members:
     url: https://github.com/owebeeone/gadren.git
     fetch: true
     push: true
+- id: mem_pyrolyze_tty
+  path: pyrolyze-tty
+  type: git
+  source_id: src_pyrolyze_tty
+  active: true
+  desired:
+    branch: main
+  remotes:
+  - name: origin
+    url: git@github.com:owebeeone/pyrolyze-tty.git
+    fetch: true
+    push: true
