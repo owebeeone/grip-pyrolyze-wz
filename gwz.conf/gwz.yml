@@ -365,3 +365,11 @@ members:
     url: git@github.com:owebeeone/glial-py.git
     fetch: true
     push: true
+- id: mem_pyrolyze_tty
+  path: pyrolyze-tty
+  type: git
+  source_id: src_pyrolyze_tty
+  active: true
+  desired:
+    local_only: true
+  remotes: []

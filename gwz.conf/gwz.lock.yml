@@ -191,6 +191,15 @@ members:
     detached: false
     dirty: false
     materialized: true
+  mem_pyrolyze_tty:
+    path: pyrolyze-tty
+    source_id: src_pyrolyze_tty
+    source_kind: git
+    commit: eed3143b57040a0a240ccefa84e66b27c5707ec5
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
   mem_rustpythonparser:
     path: RustPythonParser
     source_id: src_rustpythonparser
