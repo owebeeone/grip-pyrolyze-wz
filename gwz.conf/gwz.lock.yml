@@ -195,10 +195,10 @@ members:
     path: pyrolyze-tty
     source_id: src_pyrolyze_tty
     source_kind: git
-    commit: f3270b6459c96a41a62db2cf87e9bc9ca2e2de41
+    commit: 03f0e6ea7ac3b268d59e82602ad48ac4e8734eac
     branch: main
     detached: false
-    dirty: false
+    dirty: true
     materialized: true
   mem_rustpythonparser:
     path: RustPythonParser
