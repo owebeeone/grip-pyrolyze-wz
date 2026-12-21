@@ -177,7 +177,7 @@ members:
     path: pyrolyze-tty
     source_id: src_pyrolyze_tty
     source_kind: git
-    commit: ba53769ce51b8087deab45e0da5b4139c56ecbda
+    commit: 2a36a1fb7679708453c84fb5ff27d03be4e33729
     branch: main
     detached: false
     dirty: false
