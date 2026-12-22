@@ -17,4 +17,8 @@ This file defines workspace-level instructions for `grip-pyrolyze-wz` (GWZ works
 - Keep bespoke unit tests focused on narrow mechanics, recognition/parsing checks, edge-case failures, and diagnostics that the canonical harness cannot express cleanly.
 - Avoid duplicating the same success-path assertions in both bespoke tests and canonical output tests; duplicated coverage increases maintenance cost without improving confidence.
 
+## Reactive state
+- Represent application state that needs tracking with GRIP atoms/taps in the owning context. Express derived values through graph dependencies and subscribe to them from the UI.
+- Reuse the existing context and its lifetime; do not hide tracked state in mutable objects, memo snapshots, or manual redraw counters. Reserve memoization for exceptional native resource identity, with a concrete lifetime reason.
+
 Read and follow `AGENTS_GWZ.md` before doing any work in this workspace.
