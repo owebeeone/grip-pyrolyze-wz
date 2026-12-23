@@ -150,7 +150,7 @@ members:
     path: pyrolyze-gryth
     source_id: src_pyrolyze_gryth
     source_kind: git
-    commit: fecea1441c1c86672d7d1f59cafa930673cea553
+    commit: c0deecc8703da6bc36cd3bed6a4881affebccaa7
     branch: main
     detached: false
     dirty: false
@@ -159,7 +159,7 @@ members:
     path: pyrolyze-qt6
     source_id: src_pyrolyze_qt6
     source_kind: git
-    commit: e835ab42e9e478f1c8c91e12edacffeb5ad74cda
+    commit: 82d7564480aa9001832749ffc9cdb353ca2bdc9e
     branch: main
     detached: false
     dirty: false
@@ -231,7 +231,7 @@ members:
     path: yidl_undoable
     source_id: src_yidl_undoable
     source_kind: git
-    commit: 4a11bc6e4efcd24f681e3da6f48da7d0033954d9
+    commit: ec4da2d371fe7906e2cc091cab442a6cfef56478
     branch: main
     detached: false
     dirty: false
