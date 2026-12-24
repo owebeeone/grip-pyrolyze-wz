@@ -150,7 +150,7 @@ members:
     path: pyrolyze-gryth
     source_id: src_pyrolyze_gryth
     source_kind: git
-    commit: 9b0380bc3da80067623325cb2bd8b91dfb74bd42
+    commit: 45e5e74010af8b00f0784b85b55d30be5520409d
     branch: main
     detached: false
     dirty: false
@@ -159,7 +159,7 @@ members:
     path: pyrolyze-qt6
     source_id: src_pyrolyze_qt6
     source_kind: git
-    commit: 44e74df82ce2bed33595df43f1470a7c277bc318
+    commit: 925f59ad6bec507c58bbc12db739fc3ab43ee37b
     branch: main
     detached: false
     dirty: false
