@@ -15,7 +15,7 @@ members:
     path: gadren
     source_id: src_gadren
     source_kind: git
-    commit: 7be9b29f3b429b75c0f83b9603d6973fc41a000a
+    commit: 3d5da6204f3b68f7e5bcbceff396cb72869aef55
     branch: main
     detached: false
     dirty: false
@@ -60,7 +60,7 @@ members:
     path: grip-py-demo
     source_id: src_grip_py_demo
     source_kind: git
-    commit: 68673fb06667b7286e533e2408e8333d906e260d
+    commit: 4d18165fec2a6c51eaedc03a3568aaed16495fb0
     branch: main
     detached: false
     dirty: false
@@ -150,7 +150,7 @@ members:
     path: pyrolyze-gryth
     source_id: src_pyrolyze_gryth
     source_kind: git
-    commit: 907ac49a5aba1dc4b48984a31a0287c035342aa2
+    commit: bc5be593562c67a0620991fc528de33d39c633c4
     branch: main
     detached: false
     dirty: false
@@ -177,7 +177,7 @@ members:
     path: pyrolyze-tty
     source_id: src_pyrolyze_tty
     source_kind: git
-    commit: 398c61ff620705b1e29b2c3c2ecbcd3d52cc4840
+    commit: 98b5a6383276b163933f46a5e6b1942a6408bfb6
     branch: main
     detached: false
     dirty: false
