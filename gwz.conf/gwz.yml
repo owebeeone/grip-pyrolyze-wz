@@ -351,8 +351,12 @@ members:
   source_id: src_astichi_lean
   active: true
   desired:
-    local_only: true
-  remotes: []
+    branch: main
+  remotes:
+  - name: origin
+    url: git@github.com:owebeeone/astichi-lean.git
+    fetch: true
+    push: true
 - id: mem_glial_py
   path: glial-py
   type: git
