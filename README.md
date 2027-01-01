@@ -8,6 +8,11 @@ self-contained Git repository with its own history and remote.
 For the original transition from the submodule layout, see
 [the migration verification record](dev-docs/GWZMigration.md).
 
+## Build an application
+
+[Start a new desktop app with Gryth](https://github.com/owebeeone/pyrolyze-gryth/blob/main/docs/start-a-new-desktop-app.md)
+using Python and PyPI. You can give the guide directly to a coding assistant.
+
 ## Python 0.1.0 release
 
 The release includes [PyRolyze](https://pypi.org/project/pyrolyze/0.1.0/),

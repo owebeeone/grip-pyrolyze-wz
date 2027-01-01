@@ -24,7 +24,7 @@ members:
     path: gadren
     source_id: src_gadren
     source_kind: git
-    commit: 4da1927a6154ac699dda6ef4342adebc1f58df03
+    commit: aeb878616ff30ddbd4b58b33e76f3dda7f0fb6c6
     branch: main
     detached: false
     dirty: false
@@ -168,7 +168,7 @@ members:
     path: pyrolyze-gryth
     source_id: src_pyrolyze_gryth
     source_kind: git
-    commit: 39b28d193b92f4ef711567b9f3bf2f5b4749a560
+    commit: 8cdc39a44a2a62ca521b7c714fd5a2e86eae034d
     branch: main
     detached: false
     dirty: false
